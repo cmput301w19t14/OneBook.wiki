@@ -1,22 +1,26 @@
-**Glossary:**
+# Glossary
 
-*Owner: user who owns a book and has authority to lend it to others
+* Owner: user who owns a book and has authority to lend it to others
 
-*Borrower: user who requests books from owners and borrows books
+* Borrower: user who requests books from owners and borrows books
 
-*Login Page: page that validates user credentials 
+* Login Page: page that validates user credentials 
 
-*Home Page: initial page that shows after any user logs in
+* Home Page: initial page that shows after any user logs in
 
-*Borrowing Page: page that allows a 
+* Borrowing Page: page that allows a 
 
-*Lending Page:
+* Lending Page:
 
-*My Account Page:
+* My Account Page:
 
-*Logout Page:
+* Logout Page:
 
-*Goes to: user interface will navigate to another page
+* Goes to: user interface will navigate to another page
+
+* Essential Task
+
+* Non-Essential Task
 
 
 
