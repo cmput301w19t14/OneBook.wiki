@@ -1,4 +1,5 @@
-Glossary:
+**Glossary:**
+
 *Owner: user who owns a book and has authority to lend it to others
 
 *Borrower: user who requests books from owners and borrows books
@@ -20,4 +21,4 @@ Glossary:
 
 
 
-Creative Commons Attribution-NonCommercial 4.0 International License
+_Creative Commons Attribution-NonCommercial 4.0 International License_
