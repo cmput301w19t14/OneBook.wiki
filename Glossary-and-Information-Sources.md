@@ -1,28 +1,50 @@
 # Glossary
 
-* Owner: user who owns a book and has authority to lend it to others
+### User Types
+* User: any person who will use the application after it is fully developed. At different moments, a user may act as any of the other sub-types of users. <https://techterms.com/definition/enduser> 
 
-* Borrower: user who requests books from owners and borrows books
+* Owner:  sub-type of user who owns a book and has authority to lend it to others
+
+* Borrower: sub-type of user who currently possesses a book they borrowed from an owner
+
+* Requester: sub-type of user who requests to borrow a book from an owner, but may not get to borrow it
+
+### Product Details
+* Book: a physical copy of a written document that has an ISBN. Note that serial publications like magazines and journals do not cont. `https://www.isbn-international.org/content/what-isbn`
+
+### Application Pages & Project Planning
 
 * Login Page: page that validates user credentials 
 
 * Home Page: initial page that shows after any user logs in
 
-* Borrowing Page: page that allows a 
+* Borrowing Page: page that allows a user to borrow a book
 
-* Lending Page:
+* Lending Page: page that allows a user to lend a book
 
-* My Account Page:
+* My Account Page: page that shows the user their own account information
 
-* Logout Page:
+* Logout Page: page that allows the user to sign out of the application
 
 * Goes to: user interface will navigate to another page
 
-* Essential Task
+* Essential Task: Critical to base application functionality. To be completed in Phase 4.
 
-* Non-Essential Task
+* Non-Essential Task: Non-critical to base application functionality. Still necessary for successful final product and will be completed in Phase 5.
+
+# Competitive Products
+Edmonton Public Library Mobile Application: `https://play.google.com/store/apps/details?id=com.bibliocommons.epl&hl=en`
+
+Edmonton Public Library Website: `https://www.epl.ca/`
+
+Libby - Public Library e-book and audio book application: `https://play.google.com/store/apps/details?id=com.overdrive.mobile.android.libby`
+
+OverDrive - Public Library e-book and audio book application: `https://play.google.com/store/apps/details?id=com.overdrive.mobile.android.mediaconsole`
+
+Book Mooch - Book sharing website: `http://bookmooch.com/`
+
+Little Free Library: `https://littlefreelibrary.org/`
 
 
-
-
-_Creative Commons Attribution-NonCommercial 4.0 International License_
+#
+**Creative Commons Attribution-NonCommercial 4.0 International License**
