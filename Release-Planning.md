@@ -1,4 +1,4 @@
-In the User_Stories.doc file, the development team has categorized all user stories and "essential" or "non-essential". Essential stories will be addressed in Phase 4, as they are critical for the basic functionality of the software. Non-essential stories will be addressed in Phase 5 as they are lower priority. 
+In the User_Stories.doc file, the development team has categorized all user stories as "essential" or "non-essential". Essential stories will be addressed in Phase 4, as they are critical for the basic functionality of the software. Non-essential stories will be addressed in Phase 5 as they are lower priority. 
 
 ## **Part 4 Tasks**
 * 
@@ -19,5 +19,5 @@ In the User_Stories.doc file, the development team has categorized all user stor
 
 * notifications 
 
-* -pictures of books and of users
+* pictures of books and of users
 
