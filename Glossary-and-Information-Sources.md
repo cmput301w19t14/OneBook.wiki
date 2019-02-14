@@ -10,7 +10,7 @@
 * Requester: sub-type of user who requests to borrow a book from an owner, but may not get to borrow it
 
 ### Product Details
-* Book: a physical copy of a written document that has an ISBN. Note that serial publications like magazines and journals do not cont. `https://www.isbn-international.org/content/what-isbn`
+* Book: a physical copy of a written document that has an ISBN. Note that serial publications like magazines and journals do not cont. <https://www.isbn-international.org/content/what-isbn>
 
 ### Application Pages & Project Planning
 
@@ -33,17 +33,17 @@
 * Non-Essential Task: Non-critical to base application functionality. Still necessary for successful final product and will be completed in Phase 5.
 
 # Competitive Products
-Edmonton Public Library Mobile Application: `https://play.google.com/store/apps/details?id=com.bibliocommons.epl&hl=en`
+Edmonton Public Library Mobile Application: <https://play.google.com/store/apps/details?id=com.bibliocommons.epl&hl=en>
 
-Edmonton Public Library Website: `https://www.epl.ca/`
+Edmonton Public Library Website: <https://www.epl.ca/>
 
-Libby - Public Library e-book and audio book application: `https://play.google.com/store/apps/details?id=com.overdrive.mobile.android.libby`
+Libby - Public Library e-book and audio book application: <https://play.google.com/store/apps/details?id=com.overdrive.mobile.android.libby>
 
-OverDrive - Public Library e-book and audio book application: `https://play.google.com/store/apps/details?id=com.overdrive.mobile.android.mediaconsole`
+OverDrive - Public Library e-book and audio book application: <https://play.google.com/store/apps/details?id=com.overdrive.mobile.android.mediaconsole>
 
-Book Mooch - Book sharing website: `http://bookmooch.com/`
+Book Mooch - Book sharing website: <http://bookmooch.com/>
 
-Little Free Library: `https://littlefreelibrary.org/`
+Little Free Library: <https://littlefreelibrary.org/>
 
 
 # Licensing
