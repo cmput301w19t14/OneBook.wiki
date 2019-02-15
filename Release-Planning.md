@@ -4,7 +4,7 @@ In the User_Stories.doc file, the development team has categorized all user stor
 * ability to register (create an account) in OneBook
 * ability to log in with a unique username and password
 * show user profile with contact information
-* View book information (book title, description, status and others)
+* view book information (book title, description, status and others)
 * 
 
 * 
