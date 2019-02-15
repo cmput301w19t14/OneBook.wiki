@@ -21,7 +21,7 @@ In the User_Stories.doc file, the development team has categorized all user stor
 
 * ability to borrow the book
 
-* see all notifications on the home screen ( )
+* see all notifications on the home screen (requests to borrow, accepted request)
 
 * manually entry ISBN and do two actions:
     * If book is found: view existing book 
@@ -44,4 +44,6 @@ In the User_Stories.doc file, the development team has categorized all user stor
 * notifications 
 
 * pictures of books and of users
+
+* WOW feature
 
