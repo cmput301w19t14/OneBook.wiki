@@ -2,16 +2,36 @@ In the User_Stories.doc file, the development team has categorized all user stor
 
 ## **Part 4 Tasks**
 * ability to register (create an account) in OneBook
+
 * ability to log in with a unique username and password
+
 * ability to log out from the account
+
 * show user profile with contact information
+
 * view book information (book title, description, status and others)
+
+* edit book information
+
+* delete the book
+
+* see all appropriate books in "Lending"
+
+* see all appropriate books in "Borrowing"
+
+* ability to borrow the book
+
 * see all notifications on the home screen ( )
+
 * manually entry ISBN and do two actions:
     * If book is found: view existing book 
     * If book not found: add new book
-* 
-* 
+
+* search books based on keywords
+
+* see the location (address) where the owner of the book and borrower are supposed to meet to exchange the book
+
+* show all requests for the specific book
 
 
 ## **Part 5 Tasks**
