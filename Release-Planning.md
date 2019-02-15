@@ -45,5 +45,5 @@ In the User_Stories.doc file, the development team has categorized all user stor
 
 * pictures of books and of users
 
-* WOW feature
+* WOW feature - be able to put other requesting users on a queue once one particular request has been accepted, instead of simply deleting all other requests.
 
