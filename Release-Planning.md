@@ -3,12 +3,14 @@ In the User_Stories.doc file, the development team has categorized all user stor
 ## **Part 4 Tasks**
 * ability to register (create an account) in OneBook
 * ability to log in with a unique username and password
+* ability to log out from the account
 * show user profile with contact information
 * view book information (book title, description, status and others)
+* see all notifications on the home screen ( )
+* manually entry ISBN and do two actions:
+    * If book is found: view existing book 
+    * If book not found: add new book
 * 
-
-* 
-
 * 
 
 
