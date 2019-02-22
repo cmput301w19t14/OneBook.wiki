@@ -5,6 +5,7 @@ As an owner, I want to add a book in my books, each denoted with a clear, suitab
 so that borrowers can see the book in the list of available books, and be able to see the description of the book to determine if that is the book they want to borrow
 
 	Priority: Essential
+
 	Story Points: 2
 
 -	US 01.02.01
