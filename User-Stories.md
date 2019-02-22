@@ -4,13 +4,13 @@ Books:
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN),
 so that borrowers can see the book in the list of available books, and be able to see the description of the book to determine if that is the book they want to borrow
 
-Priority: Essential
+	Priority: Essential
 
 -	US 01.02.01
 As an owner, I want the book description by scanning it off the book (at least the ISBN),
 so that I avoid the effort of having to enter information about a book by hand
 
-Priority: Non-essential
+	Priority: Non-essential
 
 -	US 01.03.01
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed,
