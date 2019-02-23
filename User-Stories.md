@@ -1,3 +1,5 @@
+Story Point Scale: From (1 - 4), 1 = Highest effort, 4 = Least effort
+
 Books:
 
 -	US 01.01.01:
@@ -260,7 +262,9 @@ so that I know where to go to physically receive my accepted book from the owner
 
 	Story Points: 4
 
-WOW factor:
+WOW factors:
+
+Waitlist:
 
 -	US 10.01.01
 As a borrower, I want to be put on a wait-list for a book that I have requested that has been accepted by another borrower,
