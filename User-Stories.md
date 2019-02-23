@@ -1,4 +1,4 @@
-Story Point Scale: From (1 - 4), 1 = Highest effort, 4 = Least effort
+Story Point Scale: From (1 - 4), 1 = Lowest effort needed, 4 = Highest effort needed
 
 Books:
 
@@ -262,7 +262,7 @@ so that I know where to go to physically receive my accepted book from the owner
 
 	Story Points: 4
 
-WOW factors:
+**WOW factors**
 
 Waitlist:
 
