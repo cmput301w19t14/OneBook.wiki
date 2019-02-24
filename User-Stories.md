@@ -1,6 +1,6 @@
 Story Point Scale: From (1 - 4), 1 = Lowest effort needed, 4 = Highest effort needed
 
-Books:
+**Books**:
 
 -	US 01.01.01:
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN),
