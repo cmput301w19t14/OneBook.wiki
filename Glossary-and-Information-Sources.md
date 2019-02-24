@@ -32,6 +32,8 @@
 
 * Non-Essential Task: Non-critical to base application functionality. Still necessary for successful final product and will be completed in Phase 5.
 
+# Usefull Information Sources
+
 # Competitive Products
 Edmonton Public Library Mobile Application: <https://play.google.com/store/apps/details?id=com.bibliocommons.epl&hl=en>
 
