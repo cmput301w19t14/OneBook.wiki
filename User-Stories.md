@@ -286,7 +286,25 @@ Messenger:
 
 - US 11.01.01
 As an owner or borrower, I want to be able to send messages to another user,
-so that I can ask any questions or let the other user know about any extra information.
+so that I can be able to ask any questions or let the other user know about any extra information.
+
+	Priority: Non-essential
+
+	Story Points: 3
+
 
 - US 11.02.01
-As an owner or borrower, I want to be able to be not
+As an owner or borrower, I want to be able to be notified when a message has been received, 
+so there is the convenience of not always having to check messenger and being able to answer back as soon as possible.
+
+	Priority: Non-essential
+
+	Story Points: 2
+
+- US 11.03.01
+As an owner or borrower, I want each message to have a date and time,
+so there is the convenience of seeing how long its been since a message been sent or received. 
+
+	Priority: Non-essential
+
+	Story Points: 1
