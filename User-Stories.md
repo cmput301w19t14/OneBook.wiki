@@ -281,3 +281,12 @@ so there is the convenience of being able to accept a particular request from a 
 	Priority: Non-essential
 
 	Story Points: 3
+
+Messenger:
+
+- US 11.01.01
+As an owner or borrower, I want to be able to send messages to another user,
+so that I can ask any questions or let the other user know about any extra information.
+
+- US 11.02.01
+As an owner or borrower, I want to be able to be not
