@@ -59,7 +59,7 @@ so that I don't have books in the system that shouldn't be, i.e., book has been 
 
 	Story Points: 1
 
-User profile:
+**User profile:**
 
 -	US 02.01.01
 As an owner or borrower, I want a profile with a unique username and my contact information,
@@ -88,7 +88,7 @@ iii) so in general, I would want to see how many books were burrowed and success
 
 	Story Points: 2
 
-Searching:
+**Searching:**
 
 -	US 03.01.01
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords,
@@ -106,7 +106,7 @@ so that I can find out information on available books about what it's about and 
 
 	Story Points: 1
 
-Requesting:
+**Requesting:**
 
 -	US 04.01.01
 As a borrower, I want to request a book that is not currently accepted or borrowed,
@@ -140,7 +140,7 @@ so I can see the order of user requests and be able to give the book to the next
 
 	Story Points: 2
 
-Accepting:
+**Accepting:**
 
 -	US 05.01.01
 As an owner, I want to accept a request on one of my books. (Any other requests are declined,
@@ -174,7 +174,7 @@ so to avoid the effort of manually going through each book in the library to see
 
 	Story Points: 2
 
-Borrowing:
+**Borrowing:**
 
 -	US 06.01.01
 As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed,
@@ -200,7 +200,7 @@ so to avoid the effort of manually going through each book in the library to see
 
 	Story Points: 2
 
-Returning:
+**Returning:**
 
 -	US 07.01.01
 As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available,
@@ -218,7 +218,7 @@ so that I can avoid the inconvenience of manually finding the book in the databa
 
 	Story Points: 3
 
-Photographs:
+**Photographs:**
 
 -	US 08.01.01
 As an owner, I want to optionally attach a photograph to a book of mine,
@@ -244,7 +244,7 @@ so I can be given more details about a book that I would like to borrow.
 
 	Story Points: 2
 
-Location:
+**Location:**
 
 -	US 09.01.01
 As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book,
@@ -264,7 +264,7 @@ so that I know where to go to physically receive my accepted book from the owner
 
 **WOW factors**
 
-Waitlist:
+**Waitlist:**
 
 -	US 10.01.01
 As a borrower, I want to be put on a wait-list for a book that I have requested that has been accepted by another borrower,
@@ -282,7 +282,7 @@ so there is the convenience of being able to accept a particular request from a 
 
 	Story Points: 3
 
-Messenger:
+**Messenger:**
 
 - US 11.01.01
 As an owner or borrower, I want to be able to send messages to another user,
