@@ -55,10 +55,12 @@ UserSending sends a message viewable by UserReceiving
 UserSending open messenger and selects UserReceiving's username
 
 ### Pre-Condition
-UserSending knows the UserReceiving's username and the message they are going to send
+* UserSending knows the UserReceiving's username and the message they are going to send
+
+* A chat doesn't exist between UserSending and UserReceiving 
 
 ### Post-Condition
-UserReceiving will have a message from UserSending
+* UserReceiving will have a message from UserSending displayed in a chat shared between both users
 
 ### Basic Flow
 1. Messenger opens for UserSending when selected
@@ -71,9 +73,11 @@ UserReceiving will have a message from UserSending
 ### Alternate Flow
 * UserSending can exit out of sending a message and stops flow
 * UserSending is able to delete entire chat between a user
+* UserSending is able to create a new chat between a user when searching if one doesn't exist
 
 ### Exceptions
 * A UserSending can't select him/herself to send a message
+* A new chat can't be created with a user if one exists already
 
 ### Qualities
 * Messages should be viewed from newest to oldest
