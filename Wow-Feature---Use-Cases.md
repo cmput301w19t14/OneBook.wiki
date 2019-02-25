@@ -42,30 +42,41 @@ Waitlist should be updated by the system without requiring user intervention.
 # Messaging System
 
 ### Name
-
+Messenger
 
 ### Participating Actors
-
+UserSending, UserReceiving
+Note: Both actors can be an owner and/or a borrower
 
 ### Goals
+UserSending sends a message viewable by UserReceiving
 
 ### Triggers 
+UserSending open messenger and selects UserReceiving's username
 
 ### Pre-Condition
-
+UserSending knows the UserReceiving's username and the message they are going to send
 
 ### Post-Condition
-
+UserReceiving will have a message from UserSending
 
 ### Basic Flow
-
+1. Messenger opens for UserSending when selected
+2. UserSending searches for UserReceiving's username 
+2. UserSending selects UserReceiving's username
+3. UserSending inputs their message for UserReceiving and presses send
+4. System sends message to UserReceiving 
+5. UserReceiving opens messenger and views message from UserSending
 
 ### Alternate Flow
-
+* UserSending can exit out of sending a message and stops flow
+* UserSending is able to delete entire chat between a user
 
 ### Exceptions
-
+* A UserSending can't select him/herself to send a message
 
 ### Qualities
+* Messages should be viewed from newest to oldest
+* Messages are independent of a user to another user
 
 
