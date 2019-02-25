@@ -1,6 +1,6 @@
 # Waitlist
 
-#3# Name
+### Name
 Waitlist
 
 ### Participating Actors
@@ -38,5 +38,34 @@ An owner cannot be added to the waitlist of their own book.
 
 ### Qualities
 Waitlist should be updated by the system without requiring user intervention.
+
+#Messaging System
+
+### Name
+
+
+### Participating Actors
+
+
+### Goals
+
+### Triggers 
+
+### Pre-Condition
+
+
+### Post-Condition
+
+
+### Basic Flow
+
+
+### Alternate Flow
+
+
+### Exceptions
+
+
+### Qualities
 
 
