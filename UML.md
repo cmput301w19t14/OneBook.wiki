@@ -81,4 +81,3 @@ Waitlist object holds a queue of users requesting the book
 
 _Associations:_ Nofication object\
 _Compositions:_ Book object
-
