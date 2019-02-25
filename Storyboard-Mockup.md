@@ -9,4 +9,4 @@ comments added by Natalie in addition Ana's notes on diagram:
 
 
 Previous diagram:
-![](https://www.lucidchart.com/publicSegments/view/59aae4db-7b10-4c68-aacb-db4695173186/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/4f0915d8-c20b-4647-8eda-3773c65621cb/image.jpeg)
