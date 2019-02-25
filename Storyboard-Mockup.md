@@ -9,4 +9,4 @@ comments added by Natalie in addition Ana's notes on diagram:
 
 
 Previous diagram:
-![](https://www.lucidchart.com/publicSegments/view/4f0915d8-c20b-4647-8eda-3773c65621cb/image.jpeg)
+![](https://d2nlflz1v465kf.cloudfront.net/items/2h1g0q3W010f3R0I422m/C301_%20OneBook%20Storyboard.png)
