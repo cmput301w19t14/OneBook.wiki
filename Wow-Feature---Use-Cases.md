@@ -39,7 +39,7 @@ An owner cannot be added to the waitlist of their own book.
 ### Qualities
 Waitlist should be updated by the system without requiring user intervention.
 
-#Messaging System
+# Messaging System
 
 ### Name
 
