@@ -1,5 +1,7 @@
 In the User Stories wiki page, the development team has categorized all user stories as "essential" or "non-essential". Essential stories will be addressed in Phase 4, as they are critical for the basic functionality of the software. Non-essential stories will be addressed in Phase 5 as they are lower priority. 
 
+
+
 ## **Part 4 Tasks – Due March 11, 2019**
 
 ### Page Setup and Navigation – Complete by March 3, 2019
@@ -64,5 +66,6 @@ In the User Stories wiki page, the development team has categorized all user sto
 * Allow user to change their password and update their user profile (US 02.02.01)
 * Allow a user to click on the profile of another user (US 02.03.01) and view their information
 * Forgot your password option to reset a user’s password
+* Enhance design elements and make the app more visually appealing. 
 
 
