@@ -57,6 +57,7 @@ In the User Stories wiki page, the development team has categorized all user sto
   * Manually entry ISBN and do two actions:
     * If book is found: view existing book (view book page)
     * If book not found: add new book (edit book page)
+* Send push notification when you get a notification in the app
 * Ability for owners to add and delete pictures of books they own (US 08.01.01) (US 08.02.01) (US 08.03.01)
 * WOW feature - be able to put other requesting users on a queue once one particular request has been accepted, instead of simply deleting all other requests. (US 10.01.01) (US 10.02.01)
 * WOW feature – Messenger functionality so that any user can send a message to any other user. Allow users to view all of their messages and delete old messages. Notify users when they have a new message (US 11.01.01) (US 11.02.01) (US 11.03.01)
