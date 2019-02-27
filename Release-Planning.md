@@ -2,7 +2,7 @@ In the User Stories wiki page, the development team has categorized all user sto
 
 ## **Part 4 Tasks – Due March 11, 2019**
 
-### Page Setup and Navigation – Complete by March 1, 2019
+### Page Setup and Navigation – Complete by March 3, 2019
 * Create the following base activity pages. Pages only need to include basic structure and not all functionality (ex: don’t add recycler views at this stage)
   * Notifications page with a button for the side navigation bar
   * User Profile 
@@ -13,7 +13,7 @@ In the User Stories wiki page, the development team has categorized all user sto
   * View Book Page 
   * Edit Book Page 
 
-### User Login – Complete by March 1, 2019
+### User Login – Complete by March 3, 2019
 * Create a register for a new account page that allows users to create an account
 * Create a login page that allows users to log in with a unique username and password
 * Create a database and link to log in and new user pages
