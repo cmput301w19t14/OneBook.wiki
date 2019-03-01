@@ -32,6 +32,18 @@
 
 * Non-Essential Task: Non-critical to base application functionality. Still necessary for successful final product and will be completed in Phase 5.
 
+# Useful Information Sources
+
+Java® Platform, Standard Edition & Java Development Kit Version 11 API Specification: https://docs.oracle.com/en/java/javase/11/docs/api/index.html 
+
+Android Developer Guides: https://developer.android.com/guide 
+
+Android Developer Training: https://developer.android.com/courses 
+
+Android Oreo Developer Course: https://www.udemy.com/the-complete-android-oreo-developer-course/ 
+
+Video platform that contains many programming tutorials: https://www.youtube.com/ 
+
 # Competitive Products
 Edmonton Public Library Mobile Application: <https://play.google.com/store/apps/details?id=com.bibliocommons.epl&hl=en>
 
