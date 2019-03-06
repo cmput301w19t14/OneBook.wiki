@@ -1,4 +1,5 @@
 With lines that represent going to a different activity:
+**Note:** We decided to merge My Books and Lending in the same activity
 ![](https://cdn.discordapp.com/attachments/532774664745910282/552316901598953483/2.JPG)
 Without lines:
 ![](https://cdn.discordapp.com/attachments/532774664745910282/552317095749353475/SPOILER_1.JPG)
