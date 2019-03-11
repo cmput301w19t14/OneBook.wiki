@@ -1,0 +1,5 @@
+Our team referenced or used code from the following sources:
+
+* https://codelabs.developers.google.com/codelabs/firebase-android/#7
+
+* https://firebase.google.com/docs/database/android/read-and-write
