@@ -10,14 +10,6 @@ _Aggregations:_ Borrower object \
 _Compositions:_ Owner object
 
 \
-**Borrower:**\
-Borrower object has all the requests and borrowed books from a given user
-* can request a book from another user
-* can return a book to an user
-
-_Extends:_ User object
-
-\
 **Location:**\
 Location object gives information on where to meet up with a user
 * No methods
@@ -47,13 +39,6 @@ Notification object notifies users on any new requests, messages, waitlist updat
 * sends nofications to specific users
 
 _Aggregations:_ User object
-
-\
-**Owner:**\
-Owner object holds all the books the user owns and which one are requested
-* able to lend books to users
-
-_Extends:_ User object
 
 \
 **Request:**\
