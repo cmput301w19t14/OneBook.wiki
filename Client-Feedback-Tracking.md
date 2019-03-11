@@ -38,3 +38,5 @@ In part 5, we will be implementing borrowed and lended books as sub classes of B
 We have updated our design to remove the sub classes of owner and borrower. 
 
 We have updated our design so that Book no longer has borrower object in it. We opted to store borrowed and lended books within book status instead. 
+
+**UI:** In part 5, we will be focusing on the appearance of the UI but we opted to focus on functionality first. 
