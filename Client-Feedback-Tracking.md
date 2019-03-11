@@ -24,8 +24,14 @@
 # Part 3 
 ## Feedback
 **Part 2 Feedback:** addressed, just make sure your actual UI is better than mockups
+
 **OOAD:** Book shall not have borrower object in it rather each borrower can have a list of books he borrowed, may be borrowed and lended books can be different sub classes, also location shall not be in book. Waitlist can be composed of request Location shall be associated with user. 
+
 **Tests:** matches design and correct data
+
 **Tools:** All team members commit to Git/Wiki regularly
 
 ## Addressing Feedback
+**OOAD:** We kept the borrower object in the Book class because we wanted access to the name, email, and UID of the borrower within the Book Class. Instead of storing all three variable, it worked best in our design to include the entire borrower class.
+
+We have updated our design so that Book no longer has borrower object in it. We opted to store borrowed and lended books within book status instead. 
