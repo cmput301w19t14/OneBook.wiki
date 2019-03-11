@@ -15,3 +15,5 @@ Our team referenced or used code from the following sources:
 * https://developers.google.com/maps/documentation/android-sdk/start
 
 * https://www.youtube.com/watch?v=EbbrQLbDv-Y
+
+* https://stackoverflow.com/questions/15653737/oncreateoptionsmenu-inside-fragments
