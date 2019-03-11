@@ -11,3 +11,7 @@ Our team referenced or used code from the following sources:
 * https://www.youtube.com/channel/UCoNZZLhPuuRteu02rh7bzsw
 
 * https://firebase.google.com/docs/database/admin/save-data
+
+* https://developers.google.com/maps/documentation/android-sdk/start
+
+* https://www.youtube.com/watch?v=EbbrQLbDv-Y
