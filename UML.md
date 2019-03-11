@@ -79,11 +79,25 @@ BookAdapter object helps with getting a book's information
 _Extends:_ RecyclerView.Adapter object
 
 \
-**Global class use**\
+**Global class use (Associated with all classes)**\
 **Globals:**\
-Global object handles Firebase 
+Global object grabs the data from Firebase
+* initializes Firebase utility to help handle data
+* grabs an instance of the data from Firebase
 
+\
+**FirebaseUtil:**\
+FirebaseUtil object handles any data from Firebase
+* can grab books that were requested by a user
+* can grab all books the user has
+* can check if a user has no books requested or owned
 
+\
+**GeneralUtil:**\
+GeneralUtil object handles any general uses from Firebase data
+* can check the books a user had borrowed
+
+\
 **UML Diagram from Part 3:**
 [[images/C301 OneBook UML (1).png]]
 **UML Diagram from Part 4:**
