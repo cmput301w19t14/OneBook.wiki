@@ -44,6 +44,8 @@ Android Oreo Developer Course: https://www.udemy.com/the-complete-android-oreo-d
 
 Video platform that contains many programming tutorials: https://www.youtube.com/ 
 
+Style Guide: https://material.io/design/layout/spacing-methods.html#spacing
+
 # Competitive Products
 Edmonton Public Library Mobile Application: <https://play.google.com/store/apps/details?id=com.bibliocommons.epl&hl=en>
 
