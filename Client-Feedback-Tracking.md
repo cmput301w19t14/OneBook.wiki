@@ -36,6 +36,8 @@
 In part 5, we will be implementing borrowed and lended books as sub classes of Books. 
 
 We have updated our design to remove the sub classes of owner and borrower. 
+**Location:**
+We removed The location button on the view book activity. Moving it to requests. 
 
 We have updated our design so that Book no longer has borrower object in it. We opted to store borrowed and lended books within book status instead. 
 
