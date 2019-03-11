@@ -32,6 +32,9 @@
 **Tools:** All team members commit to Git/Wiki regularly
 
 ## Addressing Feedback
-**OOAD:** We kept the borrower object in the Book class because we wanted access to the name, email, and UID of the borrower within the Book Class. Instead of storing all three variable, it worked best in our design to include the entire borrower class.
+**OOAD:**
+In part 5, we will be implementing borrowed and lended books as sub classes of Books. 
+
+We have updated our design to remove the sub classes of owner and borrower. 
 
 We have updated our design so that Book no longer has borrower object in it. We opted to store borrowed and lended books within book status instead. 
