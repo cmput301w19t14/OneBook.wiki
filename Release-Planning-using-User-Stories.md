@@ -1,4 +1,5 @@
 ## Not decided:
+**Note: if Part 5 week 1 seems too big, just remove image stuff from week 1 and add to week 2**
 
 * US 01.01.01. As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
 * US 01.06.01. As an owner, I want to view and edit a book description in my books.
