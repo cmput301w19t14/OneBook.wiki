@@ -83,5 +83,8 @@ _Associations:_ Nofication object\
 _Compositions:_ Book object
 
 \
-**UML Diagram:**
+**UML Diagram from Part 3:**
 [[images/C301 OneBook UML (1).png]]
+
+**UML Diagram from Part 4:**
+[[images/C301 OneBook UML (2).png]] 
