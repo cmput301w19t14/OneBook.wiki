@@ -1,5 +1,6 @@
 **UML Descriptions**
 
+**Main Diagram**\
 **Book:**\
 Book object has all the descriptive information on a given book. 
 * can add users to a waitlist for the book 
@@ -69,6 +70,20 @@ _Associations:_ Notification object\
 _Compositions:_ Book object
 
 \
+**Adapters**\
+**BookAdapter:**\
+BookAdapter object helps with getting a book's information
+* gets the number of books a user has
+* has methods to handle displaying the book data on the view 
+
+_Extends:_ RecyclerView.Adapter object
+
+\
+**Global class use**\
+**Globals:**\
+Global object handles Firebase 
+
+
 **UML Diagram from Part 3:**
 [[images/C301 OneBook UML (1).png]]
 **UML Diagram from Part 4:**
