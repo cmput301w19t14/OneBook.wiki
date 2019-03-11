@@ -6,8 +6,7 @@ Book object has all the descriptive information on a given book.
 * can lend book to the next person in the waitlist for the book
 * created by a ISBN photo
 
-_Aggregations:_ Borrower object \
-_Compositions:_ Owner object
+_Compositions:_ User object
 
 \
 **Location:**\
@@ -34,16 +33,16 @@ _Aggregations:_ User object
 \
 **Notification:**\
 Notification object notifies users on any new requests, messages, waitlist updates, etc and if it was read
-* creates nofications when it needs to
-* able to delete a nofitications
-* sends nofications to specific users
+* creates notifications when it needs to
+* able to delete a notifications
+* sends notifications to specific users
 
 _Aggregations:_ User object
 
 \
 **Request:**\
 Request object details a borrower requesting a certain book from its owner and where to meet with location
-* sends a nofication to the borrower from the owner
+* sends a notification to the borrower from the owner
 
 _Aggregations:_ Book object 
 
@@ -55,7 +54,9 @@ User object details all information needed by a user
 * allows user to change their password
 * allows user to update their contact information
 
-_No outogoing relationships to objects_
+* methods for updating the database when user information is changed
+
+_No outgoing relationships to objects_
 
 \
 **Waitlist:**\
@@ -64,7 +65,7 @@ Waitlist object holds a queue of users requesting the book
 * able to add user to the queue
 * notifies the next user in queue when the book has become available
 
-_Associations:_ Nofication object\
+_Associations:_ Notification object\
 _Compositions:_ Book object
 
 \
