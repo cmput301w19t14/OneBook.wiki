@@ -20,3 +20,12 @@
 **Release:** Added detail to required steps to complete the project. Broke it down by completion date. Linked each step to associated user stories. 
 
 **Tool:** Ensure that all team members are engaged on GitHub even if work is done in person.
+
+# Part 3 
+## Feedback
+**Part 2 Feedback:** addressed, just make sure your actual UI is better than mockups
+**OOAD:** Book shall not have borrower object in it rather each borrower can have a list of books he borrowed, may be borrowed and lended books can be different sub classes, also location shall not be in book. Waitlist can be composed of request Location shall be associated with user. 
+**Tests:** matches design and correct data
+**Tools:** All team members commit to Git/Wiki regularly
+
+## Addressing Feedback
