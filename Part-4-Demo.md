@@ -10,3 +10,5 @@
 
 5. -> Lending - US 01.04.01 
 
+6. Click on book -> View Book
+
