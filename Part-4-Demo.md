@@ -14,7 +14,7 @@
 
 8. Navigation -> Borrowing -> Search -> "table" as keyword (US 03.01.01, US 03.02.01)
 
-9. Choose a book -> View Book -> Request (US 04.01.01)
+9. Choose a book -> View Book -> show location -> back -> Request (US 04.01.01)
 
 10. Repeat step 8 and 9 for book "chair"
 
