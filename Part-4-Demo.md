@@ -12,3 +12,11 @@
 
 6. Click on book -> View Book
 
+6) Log out
+-Log in with [owner@test.com,password]
+-In notifications -> click on notification for "table" -> accept (5.1.1)
+click on notif. for "chair" -> decline (5.02.01)
+7)Logout
+-log in with [borrower@test.ca]
+Look at Borrowing(show that status changed to"accepted" + "declined"(5.4.1)
+
