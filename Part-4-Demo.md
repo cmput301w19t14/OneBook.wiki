@@ -14,16 +14,22 @@
 
 8. Navigation -> Borrowing -> Search -> "table" as keyword - US 03.01.01, US 03.02.01 
 
+9. Choose a book -> View Book -> Request (US 04.01.01)
+
+10. Repeat step 8 and 9 for book "chair"
+
+11. Go to Borrowing and Show books borrowing (US 04.02.01)
+
 **Logout**
 
-9. Log in with [owner@test.com,password] 
+12. Log in with [owner@test.com,password] 
 
-10. In notifications -> click on notification for "table" -> accept (US 05.01.01)
+13. In notifications -> click on notification for "table" -> accept (US 05.01.01)
 click on notif. for "chair" -> decline (05.02.01)
 
 **Logout**
 
-11. log in with [borrower@test.ca]
+14. log in with [borrower@test.ca]
 
-12. Look at Borrowing(show that status changed to"accepted" + "declined"(5.4.1)
+15. Look at Borrowing(show that status changed to"accepted" + "declined"(5.4.1)
 
