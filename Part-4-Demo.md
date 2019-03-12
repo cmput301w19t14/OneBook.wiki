@@ -8,22 +8,22 @@
 
 6. Click on book -> View Book -> Edit
 
-**Log out**
+**Logout**
 
 7. Create new user(borrower@test.ca, password)
 
 8. Navigation -> Borrowing -> Search -> "table" as keyword - US 03.01.01, US 03.02.01 
 
-**Log out**
+**Logout**
 
--Log in with [owner@test.com,password] 
+9. Log in with [owner@test.com,password] 
 
--In notifications -> click on notification for "table" -> accept (5.1.1)
-click on notif. for "chair" -> decline (5.02.01)
+10. In notifications -> click on notification for "table" -> accept (US 05.01.01)
+click on notif. for "chair" -> decline (05.02.01)
 
-7)Logout
+**Logout**
 
--log in with [borrower@test.ca]
+11. log in with [borrower@test.ca]
 
-Look at Borrowing(show that status changed to"accepted" + "declined"(5.4.1)
+12. Look at Borrowing(show that status changed to"accepted" + "declined"(5.4.1)
 
