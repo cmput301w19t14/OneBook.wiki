@@ -4,15 +4,17 @@
 
 3. Navigation -> Lending -> + (Create 2 books: chair and table) - US 01.01.01
 
-**Log out**
-
-4. Create new user(borrower@test.ca, password)
-
 5. -> Lending - US 01.04.01 
 
-6. Click on book -> View Book
+6. Click on book -> View Book -> Edit
 
-6) Log out
+**Log out**
+
+7. Create new user(borrower@test.ca, password)
+
+8. Navigation -> Borrowing -> Search -> "table" as keyword - US 03.01.01, US 03.02.01 
+
+**Log out**
 
 -Log in with [owner@test.com,password] 
 
