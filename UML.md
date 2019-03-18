@@ -1,9 +1,3 @@
-\
-**UML Diagram from Part 4:**
-[[images/C301 OneBook UML (2).png]] 
-**UML Diagram from Part 3:**
-[[images/C301 OneBook UML (1).png]]
-
 **UML Descriptions**
 
 **Main Diagram**\
@@ -102,3 +96,9 @@ FirebaseUtil object handles any data from Firebase
 **GeneralUtil:**\
 GeneralUtil object handles any general uses from Firebase data
 * can check the books a user had borrowed
+
+\
+**UML Diagram from Part 3:**
+[[images/C301 OneBook UML (1).png]]
+**UML Diagram from Part 4:**
+[[images/C301 OneBook UML (2).png]] 
