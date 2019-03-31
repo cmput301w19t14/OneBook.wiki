@@ -26,7 +26,13 @@
 (2) **Relative Quality: Above average**
 
 ## Addressing Feedback
+**Documentation:** Created a pdf based javadoc
 
+**Release Planning:** Updated release planning page
+
+**Reuse Statement:** Reuse statement are updated to include what parts of code were copied and where
+
+**Tool Practices:** All team members commit to Git/Wiki regularly
 
 # Part 3 
 ## Feedback
