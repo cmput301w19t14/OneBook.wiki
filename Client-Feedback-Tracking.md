@@ -1,3 +1,22 @@
+# Part 4
+## Feedback
+
+* (2) **Addressing Feedback:** The feedback from earlier part did not need much rework but the team is always concerned about feedback 
+* (3) **Code base:** About ½ of requirements implemented and mostly well done 
+    * Has connectivity to server
+* (3) **Documentation:** Have a pdf based javadoc for part 5
+* (3) **Test Cases:**  Correct tests 
+    * Realistic test data 
+* (3) **OOD:**  Consistent diagrams with requirements, code, and tests 
+* (1) **Release Planning:**  Updated for remaining time 
+* (1) **Reuse Statement:** Reuse statement shall be updated to include what parts of code were copied and where 
+* (3) **Tangible Demo:** Logically organized by tangible features 
+    * Realistic data and inputs 
+    * All members present
+* (1) **Tool Practices:** All members commit but some seem to have slightly less contribution.
+* **(2) Relative Quality: Above average**
+
+## Addressing Feedback
 
 
 # Part 3 
