@@ -1,7 +1,7 @@
 # Glossary
 
 ### User Types
-* **User:** any person who will use the application after it is fully developed. At different moments, a user may act as any of the other sub-types of users. <https://techterms.com/definition/enduser> 
+* **User:** [any person who will use the application after it is fully developed. At different moments, a user may act as any of the other sub-types of users. ](https://techterms.com/definition/enduser)
 
 * **Owner:**  sub-type of user who owns a book and has authority to lend it to others
 
@@ -9,8 +9,12 @@
 
 * **Requester:** sub-type of user who requests to borrow a book from an owner, but may not get to borrow it
 
+* **Status:** [State or condition with respect to circumstances.](https://www.merriam-webster.com/dictionary/status) In the context of our app, a status denotes the state of a book in relation to a borrower and owner. For example, a book can be in a 'requested' status when a borrower makes a request to borrow a book. Our book can have these statuses: available, requested, accepted, or borrowed.
+
 ### Product Details
 * **Book:** [a physical copy of a written document that has an ISBN. Note that serial publications like magazines and journals do not cont.  ](https://www.isbn-international.org/content/what-isbn)
+
+* **ISBN:** [A unique, internationally utilized number code assigned to books for the purposes of identification and inventory control.](https://www.dictionary.com/browse/international-standard-book-number) Our app uses ISBN to uniquely identify books for users to browse.
 
 ### Application Pages & Project Planning
 
