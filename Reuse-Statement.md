@@ -1,5 +1,8 @@
 **Our team referenced or used code from the following sources:**
 
+* [Android multiple choice list dialog tutorial](https://www.youtube.com/watch?v=wfADRuyul04) was used as a reference to learn how to implement multiple choice list dialog
+    * Code used in Lending and Borrowing fragments
+
 * [Google Mobile Vision API QR Code and Barcode Tutorial](https://www.youtube.com/watch?v=czmEC5akcos) was used as a reference to learn how to implement Scanning of ISBN. 
     * Code used in ScanISBN and Camera activities.
 
