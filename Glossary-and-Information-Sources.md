@@ -78,13 +78,3 @@ OverDrive - Public Library e-book and audio book application: <https://play.goog
 Book Mooch - Book sharing website: <http://bookmooch.com/>
 
 Little Free Library: <https://littlefreelibrary.org/>
-
-
-# Licensing
-Copyright 2019 Natalie Hervieux, Jandaile De Guzman, Dimitri Trofimuk, Anastasia Borissova, Dustin McRorie, Oran Rohoman
-
-This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version.
-
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License along with this program.  If not, see <https://www.gnu.org/licenses/>.
