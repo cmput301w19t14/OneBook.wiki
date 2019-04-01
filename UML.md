@@ -85,7 +85,6 @@ FirebaseUtil object handles any data from Firebase
 * can grab books that were requested by a user
 * can grab all books the user has
 * can check if a user has no books requested or owned
-\
 
 
 
