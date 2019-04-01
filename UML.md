@@ -3,9 +3,10 @@
 **Main Diagram**\
 **Book:**\
 Book object has all the descriptive information on a given book. 
-* can add users to a waitlist for the book 
-* can lend book to the next person in the waitlist for the book
-* created by a ISBN photo
+* Able to initiate, accept, and complete requests
+* Able to initiate, accept, and complete returns
+* find, update, and delete books in Firebase
+* update waitlist queue and check who can request the book
 
 _Compositions:_ User object
 
@@ -14,36 +15,43 @@ _Compositions:_ User object
 Chat object has a message from a sender(the user) to a receiver
 * holds the inputted message from the right sender and receiver
 
-_Compositions:_ MessagingChatList object
+_Compositions:_ MessagingChatList object\
+_Aggregations:_ Notification object\
+_Associations:_ User object
+
 \
 **Location:**\
 Location object gives information on where to meet up with a user
 * holds the location selected by the owner or borrower
 
 _Aggregations:_ Request object
+
 \
 **MessagingChatList:**\
 MessagingSystem object controls when a conversation exists between two users
 * sends the message object 
 * checks for new messages from other users
 
-_Aggregations:_ User object
+_Associations:_ User object
 
 \
 **Notification:**\
 Notification object notifies users on any new requests, messages, waitlist updates, etc and if it was read
 * creates notifications when it needs to
-* able to delete a notifications
 * sends notifications to specific users
+* able to delete a notifications
+* delete all notifications a user has
+* deletes a location request 
 
 _Aggregations:_ User object
 
 \
 **Request:**\
-Request object details a borrower requesting a certain book from its owner and where to meet with location
+Request object details a borrower requesting a certain book from its owner 
 * sends a notification to the borrower from the owner
+* awaits a scan from borrower and owner
 
-_Aggregations:_ Book object 
+_Aggregations:_ Book object, User object
 
 \
 **User:**\
@@ -56,16 +64,6 @@ User object details all information needed by a user
 * methods for updating the database when user information is changed
 
 _No outgoing relationships to objects_
-
-\
-**Waitlist:**\
-Waitlist object holds a queue of users requesting the book
-* has the next user in queue ready
-* able to add user to the queue
-* notifies the next user in queue when the book has become available
-
-_Associations:_ Notification object\
-_Compositions:_ Book object
 
 \
 **Adapters**\
@@ -89,12 +87,6 @@ FirebaseUtil object handles any data from Firebase
 * can grab books that were requested by a user
 * can grab all books the user has
 * can check if a user has no books requested or owned
-
-\
-**GeneralUtil:**\
-GeneralUtil object handles any general uses from Firebase data
-* can check the books a user had borrowed
-
 \
 **UML Diagram from Part 3:**
 [[images/C301 OneBook UML (1).png]]
