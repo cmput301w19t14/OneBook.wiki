@@ -1,12 +1,7 @@
-* _• Numbered and tracked_
-* _requirements_
+* _• Numbered and tracked_ _requirements_
 * _• Comprehensive requirements_
-* _• Completed rationale for each_
-* _requirement_
-* _• Wow factor with complete_
-* _requirements_
-* _• Displays understanding of_
-* _requirements_
+* _• Wow factor with complete_ _requirements_
+* _• Displays understanding of_ _requirements_
 * _• Consistent with other artifacts_
 
 
@@ -14,7 +9,7 @@ Story Point Scale: From (1 - 4), 1 = Lowest effort needed, 4 = Highest effort ne
 
 **Books**:
 
--	US 01.01.01:
+1. 	US 01.01.01:
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN),
 so that borrowers can see the book in the list of available books, and be able to see the description of the book to determine if that is the book they want to borrow
 
@@ -22,7 +17,7 @@ so that borrowers can see the book in the list of available books, and be able t
 
 	Story Points: 2
 
--	US 01.02.01
+2. 	US 01.02.01
 As an owner, I want the book description by scanning it off the book (at least the ISBN),
 so that I avoid the effort of having to enter information about a book by hand
 
@@ -30,7 +25,7 @@ so that I avoid the effort of having to enter information about a book by hand
 
 	Story Points: 4
 
--	US 01.03.01
+3. 	US 01.03.01
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed,
 i) so as an owner, I can see which books are still available in the library or due to be borrowed (if requested and later accepted).
 ii) so as a borrower, I would know which books are available and not have to check manually.
