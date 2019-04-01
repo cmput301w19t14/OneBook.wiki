@@ -107,60 +107,71 @@ so that I can lend out the book to the accepted borrower and change the status o
     * Story Points: 1
 
 19.	US 05.03.01. As a borrower, I want to be notified of an accepted request, so that I can know if a book that I requested will actually be lended to me.
+    * Add notification to the Notification screen (Home Screen)
     * Priority: Non-essential
     * Story Points: 2
 
-20.	US 05.04.01. As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username,
-so to avoid the effort of manually going through each book in the library to see which ones that have already been accepted.
+20.	US 05.04.01. As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so to avoid the effort of manually going through each book in the library to see which ones that have already been accepted.
+    * Create Recycler View
     * Priority: Essential
     * Story Points: 2
 
 **Borrowing:**
 
 21.	US 06.01.01. As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed, so that I can avoid manually entering the book in the database and manually switching the status.
+    * Add camera button to menu that goes to ScanISBN activity
     * Priority: Non-essential
     * Story Points: 3
 
 22.	US 06.02.01. As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it, so that I can avoid the inconvenience of manually entering the book's id to confirm my borrowing.
+    * Add camera button to menu that goes to ScanISBN activity
     * Priority: Non-essential
     * Story Points: 3
 
 23.	US 06.03.01. As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username, so to avoid the effort of manually going through each book in the library to see which ones I already have.
+    * Create Recycler View
     * Priority: Essential
     * Story Points: 2
 
 **Returning:**
 
 24.	US 07.01.01. As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available, so to avoid the inconvenience of manually finding the book by it's identification and switching it's status.
+    * Add camera button to menu that goes to ScanISBN activity
     * Priority: Non-essential
     * Story Points: 3
 
 25.	US 07.02.01. As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available, so that I can avoid the inconvenience of manually finding the book in the database and switching it's status.
+    * Add camera button to menu that goes to ScanISBN activity
     * Priority: Non-essential
     * Story Points: 3
 
 **Photographs:**
 
 26.	US 08.01.01. As an owner, I want to optionally attach a photograph to a book of mine, so that I can provide more visual information about that particular book, i.e., the cover of the book.
+    * Create 2 options of adding images: from gallery or from camera and add it to Firebase
     * Priority: Non-essential
     * Story Points: 3
 
 27.	US 08.02.01. As an owner, I want to delete any attached photograph for a book of mine, so that I can remove visual information about a particular book that might not be relevant anymore.
+    * Delete book from Firebase
     * Priority: Non-essential	
     * Story Points: 1
 
 28.	US 08.03.01. As an owner or borrower, I want to view any attached photograph for a book, so I can be given more details about a book that I would like to borrow.
+    * Open enlarged image in Alert Dialog
     * Priority: Non-essential
     * Story Points: 2
 
 **Location:**
 
 29.	US 09.01.01. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that I can let borrowers know where to go to physically obtain their accepted book.
+    * Allow user to choose location on Google Maps
     * Priority: Non-essential (only if an address is to be given instead)
     * Story Points: 4
 
 30.	US 09.02.01. As a borrower, I want to view the geo location of where to receive a book I will be borrowing,
 so that I know where to go to physically receive my accepted book from the owner.
+    * Be able to view location on Google Maps
     * Priority: Non-essential (only if an address is to be given instead)
     * Story Points: 4
 
