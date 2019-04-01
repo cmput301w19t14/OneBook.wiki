@@ -11,7 +11,7 @@
 
 * https://www.youtube.com/watch?v=xNWcnfQggCk
 
-* https://www.youtube.com/channel/UCoNZZLhPuuRteu02rh7bzsw
+* [CodingWithMitch YouTube Channel](https://www.youtube.com/channel/UCoNZZLhPuuRteu02rh7bzsw) was used for general reference for many general topics
 
 * https://firebase.google.com/docs/database/admin/save-data
 
