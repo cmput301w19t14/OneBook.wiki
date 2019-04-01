@@ -10,22 +10,20 @@ Book object has all the descriptive information on a given book.
 _Compositions:_ User object
 
 \
+**Chat:**\
+Chat object has a message from a sender(the user) to a receiver
+* holds the inputted message from the right sender and receiver
+
+_Compositions:_ MessagingChatList object
+\
 **Location:**\
 Location object gives information on where to meet up with a user
-* No methods
+* holds the location selected by the owner or borrower
 
 _Aggregations:_ Request object
-
 \
-**Message:**\
-Message objects has the message from the user and when it was sent
-* holds the inputted message
-
-_Compositions:_ MessagingSystem object
-
-\
-**MessagingSystem:**\
-MessagingSystem object controls when a message is sent and updates for new ones
+**MessagingChatList:**\
+MessagingSystem object controls when a conversation exists between two users
 * sends the message object 
 * checks for new messages from other users
 
