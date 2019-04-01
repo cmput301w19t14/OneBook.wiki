@@ -1,4 +1,4 @@
-Our team referenced or used code from the following sources:
+**Our team referenced or used code from the following sources:**
 
 * https://www.youtube.com/watch?v=czmEC5akcos
 
