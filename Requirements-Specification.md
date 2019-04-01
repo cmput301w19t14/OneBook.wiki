@@ -97,16 +97,14 @@ iii) so in general, I would want to see how many books were burrowed and success
 
 **Searching:**
 
-11. 	US 03.01.01
-As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords,
+11. 	US 03.01.01. As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords,
 so that avoid the effort of going through and selecting each book of all available books to determine if I want to borrow that book or if it's available to be borrowed.
 
 	Priority: Non-essential
 
 	Story Points: 3
 
-12. 	US 03.02.01
-As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status,
+12. 	US 03.02.01. As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status,
 so that I can find out information on available books about what it's about and who owns it.
 
 	Priority: Essential
@@ -115,32 +113,28 @@ so that I can find out information on available books about what it's about and 
 
 **Requesting:**
 
-13. 	US 04.01.01
-As a borrower, I want to request a book that is not currently accepted or borrowed,
+13. 	US 04.01.01. As a borrower, I want to request a book that is not currently accepted or borrowed,
 so that I can eventually borrow the book should it be accepted by the owner.
 
 	Priority: Essential
 
 	Story Points: 2
 
-14. 	US 04.02.01
-As a borrower, I want to view a list of books I have requested, each book with its description, and owner username,
+14. 	US 04.02.01. As a borrower, I want to view a list of books I have requested, each book with its description, and owner username,
 so to avoid the effort of manually going through each book in the library to see which ones I have already requested.
 
 	Priority: Non-essential
 
 	Story Points: 2
 
-15.	US 04.03.01
-As an owner, I want to be notified of a request,
+15.	US 04.03.01. As an owner, I want to be notified of a request,
 so that I can view the request to determine if the request is to be accepted or rejected.
 
 	Priority: Non-essential
 
 	Story Points: 3
 
-16.	US 04.04.01
-As an owner, I want to view all the requests on one of my books,
+16.	US 04.04.01. As an owner, I want to view all the requests on one of my books,
 so I can see the order of user requests and be able to give the book to the next person once returned and also check user profiles to determine if you want to decline the request.
 
 	Priority: Essential
