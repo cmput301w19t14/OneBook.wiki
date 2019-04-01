@@ -21,14 +21,14 @@
 ### Sprint #2 (Due March 10)
 
 **Lending and Borrowing Functionality:**
-* US 01.03.01. As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed. (Story Points: 1)
-* US 04.02.01. As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. (Story Points: 2)
-* US 05.04.01. As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. (Story Points: 2)
-* US 06.03.01. As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. (Story Points: 2)
-* US 04.01.01. As a borrower, I want to request a book that is not currently accepted or borrowed. (Story Points: 2)
-* US 05.01.01. As an owner, I want to accept a request on one of my books. (Any other requests are declined.) (Story Points: 1)
-* US 05.02.01. As an owner, I want to decline a request on one of my books. (Story Points: 1)
-* US 04.03.01. As an owner, I want to be notified of a request. (Story Points: 3)
+* US 01.03.01. As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed, i) so as an owner, I can see which books are still available in the library or due to be borrowed (if requested and later accepted). ii) so as a borrower, I would know which books are available and not have to check manually. (Story Points: 1)
+* US 04.02.01. As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, so to avoid the effort of manually going through each book in the library to see which ones I have already requested. (Story Points: 2)
+* US 05.04.01. As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so to avoid the effort of manually going through each book in the library to see which ones that have already been accepted. (Story Points: 2)
+* US 06.03.01. As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username, so to avoid the effort of manually going through each book in the library to see which ones I already have. (Story Points: 2)
+* US 04.01.01. As a borrower, I want to request a book that is not currently accepted or borrowed, so that I can eventually borrow the book should it be accepted by the owner. (Story Points: 2)
+* US 05.01.01. As an owner, I want to accept a request on one of my books. (Any other requests are declined, so that I can lend out the book to the accepted borrower and change the status of the book. (Story Points: 1)
+* US 05.02.01. As an owner, I want to decline a request on one of my books, so that I can make sure that certain books are not being lended out to borrowers that I don't think should be borrowing a particular book. (Story Points: 1)
+* US 04.03.01.As an owner, I want to be notified of a request, so that I can view the request to determine if the request is to be accepted or rejected. (Story Points: 3)
 
 ## Part 5 Project Release.
 
