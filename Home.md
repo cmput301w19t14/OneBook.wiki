@@ -22,7 +22,7 @@ OneBook is an app for tracking and managing borrowed books between users.
 
 ## Video Demo
 
-Our video: https://www.youtube.com/watch?v=FEIjzGi3p2A&
+Our video: https://youtu.be/FEIjzGi3p2A
 
 ## License
 
