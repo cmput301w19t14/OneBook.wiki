@@ -13,17 +13,17 @@
 
 * **Scan:** In our app, a user can use their device's camera to scan a book's ISBN to retrieve information (ISBN) or change the status of a book.
 
-* **Request:** The act of asking for something to be given or done. In the context of our app, borrowers can ask owners to lend them a book. Owners will be notified of requests on the books they own, and can either accept or decline them.
+* **Request:** A request to borrow book(s) from other users. Owners will be notified of requests on the books they own, and can either accept or decline them.
 
 * **Search:** To explore or examine in order to discover. In the context of our app, search is a term used to describe the act of a user looking for a book to borrow.
 
-* **Accept:** To agree or consent to. In our app, accept is an action performed by an owner to allow a borrower to borrow a book.
+* **Accept:** Owner has the choice to accept the borrow request from other users.
 
-* **Decline:** To withhold or deny consent to do, enter into or upon, etc.; refuse. In our app, decline is an action performed by an owner to deny a borrower's request to borrow a book.
+* **Reject:** Owner has the choice to reject the borrow request from other users.
 
-* **Photograph:** A picture produced by photography. In our app, photographs are pictures provided by owners to be attached to books for visual identification.
+* **Photograph:** In our app, photographs are pictures provided by owners to be attached to books for visual identification,as well as images used for profile images.
 
-* **Location:** A place or situation occupied. In the context of our app, a location is a real world place where an owner and a borrower can meet to deliver a book from one to another.
+* **Location:** A location is a place where an owner and a borrower can meet to deliver a book from one to another.
 
 * **Message:** If you message someone, you send them a message electronically using a computer or another device such as a mobile phone. In our app, users can send messages to each other by accessing a chat interface.
 
