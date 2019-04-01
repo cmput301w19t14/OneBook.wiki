@@ -25,3 +25,5 @@
 * https://stackoverflow.com/questions/15653737/oncreateoptionsmenu-inside-fragments
 
 * https://www.youtube.com/watch?v=fJWFeW09qeE
+
+* https://stackoverflow.com/questions/5448653/how-to-implement-onbackpressed-in-fragments
