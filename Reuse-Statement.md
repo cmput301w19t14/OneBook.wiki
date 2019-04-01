@@ -9,7 +9,7 @@
 
 * https://www.homeandlearn.co.uk/android/intent_put_extra.html
 
-* https://www.youtube.com/watch?v=xNWcnfQggCk
+* [How to get retrieve data from firebase database 2018](https://www.youtube.com/watch?v=xNWcnfQggCk) was used to learn about Firebase
 
 * [CodingWithMitch YouTube Channel](https://www.youtube.com/channel/UCoNZZLhPuuRteu02rh7bzsw) was used for general reference on various topics
 
