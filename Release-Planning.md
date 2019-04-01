@@ -2,7 +2,7 @@
 
 [Link to original User Stories](https://eclass.srv.ualberta.ca/mod/page/view.php?id=3386987)
 
-We prioritized riskier and essential requirements earlier.
+We prioritized riskier (Highest effort needed) and essential requirements earlier.
 
 ## Part 4 Project Release.
 
