@@ -1,4 +1,3 @@
-* _• Numbered and tracked_ _requirements_
 * _• Comprehensive requirements_
 * _• Wow factor with complete_ _requirements_
 * _• Displays understanding of_ _requirements_
