@@ -1,13 +1,13 @@
-_• Numbered and tracked_
-_requirements_
-_• Comprehensive requirements_
-_• Completed rationale for each_
-_requirement_
-_• Wow factor with complete_
-_requirements_
-_• Displays understanding of_
-_requirements_
-_• Consistent with other artifacts_
+* _• Numbered and tracked_
+* _requirements_
+* _• Comprehensive requirements_
+* _• Completed rationale for each_
+* _requirement_
+* _• Wow factor with complete_
+* _requirements_
+* _• Displays understanding of_
+* _requirements_
+* _• Consistent with other artifacts_
 
 
 Story Point Scale: From (1 - 4), 1 = Lowest effort needed, 4 = Highest effort needed
