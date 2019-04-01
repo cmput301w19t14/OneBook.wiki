@@ -23,7 +23,7 @@
 * https://developers.google.com/maps/documentation/android-sdk/start
 
 * https://www.youtube.com/watch?v=EbbrQLbDv-Y
-   *This was used in MainActivity.java to set up fragments that work with the navigation bar.
+    * This was used in MainActivity.java to set up fragments that work with the navigation bar.
 
 * https://stackoverflow.com/questions/15653737/oncreateoptionsmenu-inside-fragments
 
