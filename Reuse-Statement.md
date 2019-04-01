@@ -42,5 +42,8 @@
 * [Waiting for database to upload before updating views] https://stackoverflow.com/questions/17237287/how-can-i-wait-for-10-second-without-locking-application-ui-in-android
 
 * [requesting app permissions in our code] https://developer.android.com/training/permissions/requesting
+     * Used in ScanISBNActivity, AddActivity,EditUserActivity
+
 
 * [grabbing photos from the database] https://stackoverflow.com/questions/50570893/after-upload-a-file-in-android-firebase-storage-how-get-the-file-download-url-g/50572357
+    * influenced EditBookActivity,UserProfile,BookAdapter,MessageAdapter 
