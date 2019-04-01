@@ -1,6 +1,7 @@
 **Our team referenced or used code from the following sources:**
 
-* [Google Mobile Vision API QR Code and Barcode Tutorial](https://www.youtube.com/watch?v=czmEC5akcos) was used to learn how to implement Scanning of ISBN. Code used in ScanISBN and Camera activities.
+* [Google Mobile Vision API QR Code and Barcode Tutorial](https://www.youtube.com/watch?v=czmEC5akcos) was used to learn how to implement Scanning of ISBN. 
+    * Code used in ScanISBN and Camera activities.
 
 * https://codelabs.developers.google.com/codelabs/firebase-android/#7
 
