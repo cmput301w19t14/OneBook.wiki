@@ -7,6 +7,8 @@ OneBook is an app for tracking and managing borrowed books between users.
 * [Requirements Specification](https://github.com/cmput301w19t14/OneBook/wiki/Requirements-Specification)
 * [Release Planning](https://github.com/cmput301w19t14/OneBook/wiki/Release-Planning)
 * [Reuse Statement](https://github.com/cmput301w19t14/OneBook/wiki/Reuse-Statement)
+* [UML](https://github.com/cmput301w19t14/OneBook/wiki/UML)
+* [Wow Feature Use Cases](https://github.com/cmput301w19t14/OneBook/wiki/Wow-Feature---Use-Cases)
 
 ## Team Members (Team 14):
 * Anastasia Borissova - aborisso
