@@ -139,7 +139,7 @@ so that I can view the request to determine if the request is to be accepted or 
 
 	Story Points: 3
 
--	US 04.04.01
+16.	US 04.04.01
 As an owner, I want to view all the requests on one of my books,
 so I can see the order of user requests and be able to give the book to the next person once returned and also check user profiles to determine if you want to decline the request.
 
@@ -149,7 +149,7 @@ so I can see the order of user requests and be able to give the book to the next
 
 **Accepting:**
 
--	US 05.01.01
+17.	US 05.01.01
 As an owner, I want to accept a request on one of my books. (Any other requests are declined,
 so that I can lend out the book to the accepted borrower and change the status of the book.
 
@@ -157,7 +157,7 @@ so that I can lend out the book to the accepted borrower and change the status o
 
 	Story Points: 1
 
--	US 05.02.01
+18.	US 05.02.01
 As an owner, I want to decline a request on one of my books,
 so that I can make sure that certain books are not being lended out to borrowers that I don't think should be borrowing a particular book.
 
@@ -165,7 +165,7 @@ so that I can make sure that certain books are not being lended out to borrowers
 
 	Story Points: 1
 
--	US 05.03.01
+19.	US 05.03.01
 As a borrower, I want to be notified of an accepted request,
 so that I can know if a book that I requested will actually be lended to me.
 
@@ -173,7 +173,7 @@ so that I can know if a book that I requested will actually be lended to me.
 
 	Story Points: 2
 
--	US 05.04.01
+20.	US 05.04.01
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username,
 so to avoid the effort of manually going through each book in the library to see which ones that have already been accepted.
 
@@ -183,7 +183,7 @@ so to avoid the effort of manually going through each book in the library to see
 
 **Borrowing:**
 
--	US 06.01.01
+21.	US 06.01.01
 As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed,
 so that I can avoid manually entering the book in the database and manually switching the status.
 
@@ -191,7 +191,7 @@ so that I can avoid manually entering the book in the database and manually swit
 
 	Story Points: 3
 
--	US 06.02.01
+22.	US 06.02.01
 As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it,
 so that I can avoid the inconvenience of manually entering the book's id to confirm my borrowing.
 
@@ -199,7 +199,7 @@ so that I can avoid the inconvenience of manually entering the book's id to conf
 
 	Story Points: 3
 
--	US 06.03.01
+23.	US 06.03.01
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username,
 so to avoid the effort of manually going through each book in the library to see which ones I already have.
 
@@ -209,7 +209,7 @@ so to avoid the effort of manually going through each book in the library to see
 
 **Returning:**
 
--	US 07.01.01
+24.	US 07.01.01
 As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available,
 so to avoid the inconvenience of manually finding the book by it's identification and switching it's status.
 
@@ -217,7 +217,7 @@ so to avoid the inconvenience of manually finding the book by it's identificatio
 
 	Story Points: 3
 
--	US 07.02.01
+25.	US 07.02.01
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available,
 so that I can avoid the inconvenience of manually finding the book in the database and switching it's status.
 
@@ -227,7 +227,7 @@ so that I can avoid the inconvenience of manually finding the book in the databa
 
 **Photographs:**
 
--	US 08.01.01
+26.	US 08.01.01
 As an owner, I want to optionally attach a photograph to a book of mine,
 so that I can provide more visual information about that particular book, i.e., the cover of the book.
 
@@ -235,7 +235,7 @@ so that I can provide more visual information about that particular book, i.e., 
 
 	Story Points: 3
 
--	US 08.02.01
+27.	US 08.02.01
 As an owner, I want to delete any attached photograph for a book of mine,
 so that I can remove visual information about a particular book that might not be relevant anymore.
 
@@ -243,7 +243,7 @@ so that I can remove visual information about a particular book that might not b
 
 	Story Points: 1
 
--	US 08.03.01
+28.	US 08.03.01
 As an owner or borrower, I want to view any attached photograph for a book.
 so I can be given more details about a book that I would like to borrow.
 
@@ -253,7 +253,7 @@ so I can be given more details about a book that I would like to borrow.
 
 **Location:**
 
--	US 09.01.01
+29.	US 09.01.01
 As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book,
 so that I can let borrowers know where to go to physically obtain their accepted book.
 
@@ -261,7 +261,7 @@ so that I can let borrowers know where to go to physically obtain their accepted
 
 	Story Points: 4
 
--	US 09.02.01
+30.	US 09.02.01
 As a borrower, I want to view the geo location of where to receive a book I will be borrowing,
 so that I know where to go to physically receive my accepted book from the owner.
 
@@ -273,7 +273,7 @@ so that I know where to go to physically receive my accepted book from the owner
 
 **Waitlist:**
 
--	US 10.01.01
+31.	US 10.01.01
 As a borrower, I want to be put on a wait-list for a book that I have requested that has been accepted by another borrower,
 so that I can avoid the effort of having to find that book and requesting it again after it becomes available.
 
@@ -281,7 +281,7 @@ so that I can avoid the effort of having to find that book and requesting it aga
 
 	Story Points: 3
 
--	US 10.02.01
+32.	US 10.02.01
 As an owner, I want to be notified when a book with a wait-list has just switched its status from "borrowed" to "available", 
 so there is the convenience of being able to accept a particular request from a list of requests from multiple borrowers.
 
@@ -291,7 +291,7 @@ so there is the convenience of being able to accept a particular request from a 
 
 **Messenger:**
 
-- US 11.01.01
+33. US 11.01.01
 As an owner or borrower, I want to be able to send messages to another user,
 so that I can be able to ask any questions or let the other user know about any extra information.
 
@@ -300,7 +300,7 @@ so that I can be able to ask any questions or let the other user know about any 
 	Story Points: 3
 
 
-- US 11.02.01
+34. US 11.02.01
 As an owner or borrower, I want to be able to be notified when a message has been received, 
 so there is the convenience of not always having to check messenger and being able to answer back as soon as possible.
 
@@ -308,7 +308,7 @@ so there is the convenience of not always having to check messenger and being ab
 
 	Story Points: 2
 
-- US 11.03.01
+35. US 11.03.01
 As an owner or borrower, I want each message to have a date and time,
 so there is the convenience of seeing how long its been since a message been sent or received. 
 
