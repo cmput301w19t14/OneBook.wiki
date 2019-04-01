@@ -1,11 +1,10 @@
 Welcome to the OneBook wiki!
 
+* [Glossary](https://github.com/cmput301w19t14/OneBook/wiki/Glossary-and-Information-Sources)
 * [Client Feedback Tracking](https://github.com/cmput301w19t14/OneBook/wiki/Client-Feedback-Tracking)
 * [Requirements Specification](https://github.com/cmput301w19t14/OneBook/wiki/Requirements-Specification)
 * [Release Planning](https://github.com/cmput301w19t14/OneBook/wiki/Release-Planning)
 * [Reuse Statement](https://github.com/cmput301w19t14/OneBook/wiki/Reuse-Statement)
-* [Glossary](https://github.com/cmput301w19t14/OneBook/wiki/Glossary-and-Information-Sources)
-
 
 ## Team Members (Team 14):
 * Anastasia Borissova - aborisso
