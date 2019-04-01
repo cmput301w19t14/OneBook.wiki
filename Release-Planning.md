@@ -34,21 +34,21 @@
 
 ### Sprint #1 (Due March 17)
 
-* US 01.05.01. As an owner, I want to view a list of all my books, filtered by status.
-* US 04.04.01. As an owner, I want to view all the requests on one of my books.
-* US 09.02.01. As a borrower, I want to view the geo location of where to receive a book I will be borrowing. (IN PROGRESS)
-* US 09.01.01. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
-* WOW feature: messaging and wait list
+* US 01.05.01. As an owner, I want to view a list of all my books, filtered by status. (Story Points: )
+* US 04.04.01. As an owner, I want to view all the requests on one of my books.(Story Points: )
+* US 09.02.01. As a borrower, I want to view the geo location of where to receive a book I will be borrowing. (IN PROGRESS) (Story Points: )
+* US 09.01.01. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. (Story Points: )
+* WOW feature: messaging and wait list. (Story Points: )
 
 ### Sprint #2 (Due March 24)
-* US 01.02.01. As an owner, I want the book description by scanning it off the book (at least the ISBN).
-* US 06.01.01. As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
-* US 06.02.01. As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
-* US 07.01.01. As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
-* US 07.02.01. As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
+* US 01.02.01. As an owner, I want the book description by scanning it off the book (at least the ISBN). (Story Points: )
+* US 06.01.01. As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. (Story Points: )
+* US 06.02.01. As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. (Story Points: )
+* US 07.01.01. As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available. (Story Points: )
+* US 07.02.01. As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available. (Story Points: )
 
-###Sprint #3 (Due March 31)
-* US 08.01.01. As an owner, I want to optionally attach a photograph to a book of mine.
-* US 08.02.01. As an owner, I want to delete any attached photograph for a book of mine.
-* US 08.03.01. As an owner or borrower, I want to view any attached photograph for a book.
-* US 02.03.01. As an owner or borrower, I want to retrieve and show the profile of a presented username.
+### Sprint #3 (Due March 31)
+* US 08.01.01. As an owner, I want to optionally attach a photograph to a book of mine. (Story Points: )
+* US 08.02.01. As an owner, I want to delete any attached photograph for a book of mine. (Story Points: )
+* US 08.03.01. As an owner or borrower, I want to view any attached photograph for a book. (Story Points: )
+* US 02.03.01. As an owner or borrower, I want to retrieve and show the profile of a presented username. (Story Points: )
