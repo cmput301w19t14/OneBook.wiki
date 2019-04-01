@@ -9,7 +9,7 @@
 
 * **Requester:** sub-type of user who requests to borrow a book from an owner, but may not get to borrow it
 
-* **Status:** [State or condition with respect to circumstances.](https://www.merriam-webster.com/dictionary/status) In the context of our app, a status denotes the state of a book in relation to a borrower and owner. For example, a book can be in a 'requested' status when a borrower makes a request to borrow a book. Our book can have these statuses: available, requested, accepted, or borrowed.
+* **Status:** a status denotes the state of a book in relation to a borrower and owner. For example, a book can be in a 'requested' status when a borrower makes a request to borrow a book. Our book can have these statuses: available, requested, accepted, or borrowed.
 
 * **Scan:** In our app, a user can use their device's camera to scan a book's ISBN to retrieve information (ISBN) or change the status of a book.
 
