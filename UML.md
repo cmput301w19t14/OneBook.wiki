@@ -1,3 +1,10 @@
+**UML Diagram from Part 5:**
+[[images/C301 OneBook UML (3).png]] 
+**UML Diagram from Part 4:**
+[[images/C301 OneBook UML (2).png]] 
+**UML Diagram from Part 3:**
+[[images/C301 OneBook UML (1).png]]
+
 **UML Descriptions**
 
 **Main Diagram**\
@@ -79,11 +86,6 @@ FirebaseUtil object handles any data from Firebase
 * can grab all books the user has
 * can check if a user has no books requested or owned
 \
-**UML Diagram from Part 5:**
-[[images/C301 OneBook UML (3).png]] 
-**UML Diagram from Part 4:**
-[[images/C301 OneBook UML (2).png]] 
-**UML Diagram from Part 3:**
-[[images/C301 OneBook UML (1).png]]
+
 
 
