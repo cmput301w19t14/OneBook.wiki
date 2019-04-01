@@ -27,7 +27,9 @@
 
 * https://stackoverflow.com/questions/15653737/oncreateoptionsmenu-inside-fragments
 
-* [Chat App](https://www.youtube.com/watch?v=fJWFeW09qeE) was used a basis and understanding of how messaging functionality was implemented.  
+* https://www.youtube.com/watch?v=fJWFeW09qeE
+     * This was used a basis and understanding of how messaging functionality was implemented.  
+     * In messaging adapter, activity, and user/chat fragments
 
 * https://stackoverflow.com/questions/5448653/how-to-implement-onbackpressed-in-fragments
 
