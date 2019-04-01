@@ -32,3 +32,11 @@
 * https://stackoverflow.com/questions/5448653/how-to-implement-onbackpressed-in-fragments
 
 * https://stackoverflow.com/questions/38438619/how-to-return-to-previous-fragment-by-clicking-backnot-hardware-back-button
+
+* [For recycler view testing] https://github.com/dannyroa/espresso-samples/blob/master/RecyclerView/app/src/androidTest/java/com/dannyroa/espresso_samples/recyclerview/RecyclerViewMatcher.java
+
+* [For clicking inside recycler view] https://stackoverflow.com/questions/28476507/using-espresso-to-click-view-inside-recyclerview-item
+
+* [For tricky child object clicking with testing] https://stackoverflow.com/questions/24748303/selecting-child-view-at-index-using-espresso
+
+* [Waiting for database to upload before updating views] https://stackoverflow.com/questions/17237287/how-can-i-wait-for-10-second-without-locking-application-ui-in-android
