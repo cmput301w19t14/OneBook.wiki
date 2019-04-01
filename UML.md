@@ -66,15 +66,6 @@ User object details all information needed by a user
 _No outgoing relationships to objects_
 
 \
-**Adapters**\
-**BookAdapter:**\
-BookAdapter object helps with getting a book's information
-* gets the number of books a user has
-* has methods to handle displaying the book data on the view 
-
-_Extends:_ RecyclerView.Adapter object
-
-\
 **Global class use (Associated with all classes)**\
 **Globals:**\
 Global object grabs the data from Firebase
