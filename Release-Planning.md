@@ -34,11 +34,19 @@
 
 ### Sprint #1 (Due March 17)
 
-* US 01.05.01. As an owner, I want to view a list of all my books, filtered by status. (Story Points: )
-* US 04.04.01. As an owner, I want to view all the requests on one of my books.(Story Points: )
-* US 09.02.01. As a borrower, I want to view the geo location of where to receive a book I will be borrowing. (IN PROGRESS) (Story Points: )
-* US 09.01.01. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. (Story Points: )
-* WOW feature: messaging and wait list. (Story Points: )
+* US 01.05.01. As an owner, I want to view a list of all my books, filtered by status. (Story Points: 2)
+* US 04.04.01. As an owner, I want to view all the requests on one of my books.(Story Points: 2)
+* US 09.02.01. As a borrower, I want to view the geo location of where to receive a book I will be borrowing. (IN PROGRESS) (Story Points: 4)
+* US 09.01.01. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. (Story Points: 4)
+
+**WOW feature: messaging. (Story Points: ) **
+* US 10.01.01 As a borrower, I want to be put on a wait-list for a book that I have requested that has been accepted by another borrower, so that I can avoid the effort of having to find that book and requesting it again after it becomes available. (Story Points: )
+* US 10.02.01 As an owner, I want to be notified when a book with a wait-list has just switched its status from "borrowed" to "available", so there is the convenience of being able to accept a particular request from a list of requests from multiple borrowers. (Story Points: )
+
+**WOW feature: wait list.** 
+* US 11.01.01 As an owner or borrower, I want to be able to send messages to another user, so that I can be able to ask any questions or let the other user know about any extra information. (Story Points: )
+* US 11.02.01 As an owner or borrower, I want to be able to be notified when a message has been received, so there is the convenience of not always having to check messenger and being able to answer back as soon as possible. (Story Points: )
+* US 11.03.01 As an owner or borrower, I want each message to have a date and time, so there is the convenience of seeing how long its been since a message been sent or received. (Story Points: )
 
 ### Sprint #2 (Due March 24)
 * US 01.02.01. As an owner, I want the book description by scanning it off the book (at least the ISBN). (Story Points: )
