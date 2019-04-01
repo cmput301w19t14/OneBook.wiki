@@ -11,12 +11,26 @@
 
 * **Status:** [State or condition with respect to circumstances.](https://www.merriam-webster.com/dictionary/status) In the context of our app, a status denotes the state of a book in relation to a borrower and owner. For example, a book can be in a 'requested' status when a borrower makes a request to borrow a book. Our book can have these statuses: available, requested, accepted, or borrowed.
 
+* **Scan:** In our app, a user can use their device's camera to scan a book's ISBN to retrieve information (ISBN) or change the status of a book.
+
+* **Request:** The act of asking for something to be given or done. In the context of our app, borrowers can ask owners to lend them a book. Owners will be notified of requests on the books they own, and can either accept or decline them.
+
+* **Search:** To explore or examine in order to discover. In the context of our app, search is a term used to describe the act of a user looking for a book to borrow.
+
+* **Accept:** To agree or consent to. In our app, accept is an action performed by an owner to allow a borrower to borrow a book.
+
+* **Decline:** To withhold or deny consent to do, enter into or upon, etc.; refuse. In our app, decline is an action performed by an owner to deny a borrower's request to borrow a book.
+
+* **Photograph:** A picture produced by photography. In our app, photographs are pictures provided by owners to be attached to books for visual identification.
+
+* **Location:** A place or situation occupied. In the context of our app, a location is a real world place where an owner and a borrower can meet to deliver a book from one to another.
+
+* **Message:** If you message someone, you send them a message electronically using a computer or another device such as a mobile phone. In our app, users can send messages to each other by accessing a chat interface.
+
 ### Product Details
 * **Book:** [a physical copy of a written document that has an ISBN. Note that serial publications like magazines and journals do not cont.  ](https://www.isbn-international.org/content/what-isbn)
 
 * **ISBN:** [A unique, internationally utilized number code assigned to books for the purposes of identification and inventory control.](https://www.dictionary.com/browse/international-standard-book-number) Our app uses ISBN to uniquely identify books for users to browse.
-
-* **Scan:** In our app, a user can use their device's camera to scan a book's ISBN to retrieve information (ISBN) or change the status of a book.
 
 ### Application Pages & Project Planning
 
