@@ -102,3 +102,6 @@ GeneralUtil object handles any general uses from Firebase data
 [[images/C301 OneBook UML (1).png]]
 **UML Diagram from Part 4:**
 [[images/C301 OneBook UML (2).png]] 
+**UML Diagram from Part 5:**
+[[images/C301 OneBook UML (3).png]] 
+
