@@ -1,36 +1,36 @@
 # Glossary
 
 ### User Types
-* User: any person who will use the application after it is fully developed. At different moments, a user may act as any of the other sub-types of users. <https://techterms.com/definition/enduser> 
+* **User:** any person who will use the application after it is fully developed. At different moments, a user may act as any of the other sub-types of users. <https://techterms.com/definition/enduser> 
 
-* Owner:  sub-type of user who owns a book and has authority to lend it to others
+* **Owner:**  sub-type of user who owns a book and has authority to lend it to others
 
-* Borrower: sub-type of user who currently possesses a book they borrowed from an owner
+* **Borrower:** sub-type of user who currently possesses a book they borrowed from an owner
 
-* Requester: sub-type of user who requests to borrow a book from an owner, but may not get to borrow it
+* **Requester:** sub-type of user who requests to borrow a book from an owner, but may not get to borrow it
 
 ### Product Details
-* Book: a physical copy of a written document that has an ISBN. Note that serial publications like magazines and journals do not cont. <https://www.isbn-international.org/content/what-isbn>
+* **Book:** a physical copy of a written document that has an ISBN. Note that serial publications like magazines and journals do not cont. <https://www.isbn-international.org/content/what-isbn>
 
 ### Application Pages & Project Planning
 
-* Login Page: page that validates user credentials 
+* **Login Page:** page that validates user credentials 
 
-* Home Page: initial page that shows after any user logs in
+* **Home Page:** initial page that shows after any user logs in
 
-* Borrowing Page: page that allows a user to borrow a book
+* **Borrowing Page:** page that allows a user to borrow a book
 
-* Lending Page: page that allows a user to lend a book
+* **Lending Page:** page that allows a user to lend a book
 
-* My Account Page: page that shows the user their own account information
+* **My Account Page:** page that shows the user their own account information
 
-* Logout Page: page that allows the user to sign out of the application
+* **Logout Page:** page that allows the user to sign out of the application
 
-* Goes to: user interface will navigate to another page
+* **Goes to:** user interface will navigate to another page
 
-* Essential Task: Critical to base application functionality. To be completed in Phase 4.
+* **Essential Task:** Critical to base application functionality. To be completed in Phase 4.
 
-* Non-Essential Task: Non-critical to base application functionality. Still necessary for successful final product and will be completed in Phase 5.
+* **Non-Essential Task:** Non-critical to base application functionality. Still necessary for successful final product and will be completed in Phase 5.
 
 # Useful Information Sources
 
