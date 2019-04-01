@@ -45,25 +45,27 @@ so that I avoid the effort of having to enter information about a book by hand
 
 8. US 02.01.01. As an owner or borrower, I want a profile with a unique username and my contact information,
 i) so that I as an owner can have access an account with owner privileges, and be able to communicate with current borrowers. ii) so as a borrower, I would want to know which books I have borrowed and know if any books I requested are available as well as the contact information available to the owner.
+    * Create a user account in Firebase
     * Priority: Essential
     * Story Points: 3
 
-9. US 02.02.01. As an owner or borrower, I want to edit the contact information in my profile, so that I can modify the information in case it changes, i.e., new phone number or email address.
+9. US 02.02.01. As an owner or borrower, I want to edit the contact information in my profile, so that I can modify the information in case it changes, i.e., new email address.
     * Priority: Non-essential
     * Story Points: 1
 
 10. US 02.03.01. As an owner or borrower, I want to retrieve and show the profile of a presented username, i) so as an owner, I can pull up contact information of any particular borrower so I can contact them. ii) so as a borrower, I can possibly contact other borrowers. iii) so in general, I would want to see how many books were burrowed and successfully returned by the user to see how trustworthy they may be.
+    * Make every username in app clickable
     * Priority: Non-essential
     * Story Points: 2
 
 **Searching:**
 
 11. US 03.01.01. As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords, so that avoid the effort of going through and selecting each book of all available books to determine if I want to borrow that book or if it's available to be borrowed.
+    * Go through all books in the Firebase and check for keywords
     * Priority: Non-essential
     * Story Points: 3
 
-12. US 03.02.01. As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status,
-so that I can find out information on available books about what it's about and who owns it.
+12. US 03.02.01. As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status, so that I can find out information on available books about what it's about and who owns it.
     * Priority: Essential
     * Story Points: 1
 
