@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/541078751287443456/562126908037398581/One_Book_Logo_small6074.png)
+<img src="https://github.com/cmput301w19t14/OneBook/blob/master/doc/One%20Book%20Logo%20-%20with%20text.png" alt="alt text" width="225" height="225">
 
 Welcome to the OneBook wiki!
 
