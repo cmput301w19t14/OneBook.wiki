@@ -1,4 +1,4 @@
-<img src="https://github.com/cmput301w19t14/OneBook/blob/master/doc/One%20Book%20Logo%20-%20with%20text.png" alt="alt text" width="225" height="225">
+<img src="https://github.com/cmput301w19t14/OneBook/blob/master/doc/One%20Book%20Logo%20-%20with%20text.png" alt="alt text" width="215" height="225">
 
 Welcome to the OneBook wiki!
 
