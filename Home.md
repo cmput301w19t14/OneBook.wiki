@@ -1,4 +1,5 @@
 Welcome to the OneBook wiki!
+
 OneBook is an app for tracking and managing borrowed books between users.
 
 * [Glossary](https://github.com/cmput301w19t14/OneBook/wiki/Glossary-and-Information-Sources)
