@@ -1,6 +1,7 @@
 **Story Point Scale: From (1 - 4), 1 = Lowest effort needed, 4 = Highest effort needed**
 
 [Link to original User Stories](https://eclass.srv.ualberta.ca/mod/page/view.php?id=3386987)
+We prioritized riskier and essential requirements earlier.
 
 ## Part 4 Project Release.
 
