@@ -1,4 +1,4 @@
-                      ![](https://cdn.discordapp.com/attachments/541078751287443456/562126908037398581/One_Book_Logo_small6074.png)
+![](https://cdn.discordapp.com/attachments/541078751287443456/562126908037398581/One_Book_Logo_small6074.png)
 
 Welcome to the OneBook wiki!
 
