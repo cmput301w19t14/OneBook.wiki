@@ -1,5 +1,7 @@
 **Our team referenced or used code from the following sources:**
 
+* This song was used in the promotional video. https://www.youtube.com/watch?v=dTAAsCNK7RA
+
 * [Android multiple choice list dialog tutorial](https://www.youtube.com/watch?v=wfADRuyul04) was used as a reference to learn how to implement multiple choice list dialog
     * Code used in Lending and Borrowing fragments
 
