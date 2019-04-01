@@ -1,9 +1,3 @@
-* _• Comprehensive requirements_
-* _• Wow factor with complete_ _requirements_
-* _• Displays understanding of_ _requirements_
-* _• Consistent with other artifacts_
-
-
 Story Point Scale: From (1 - 4), 1 = Lowest effort needed, 4 = Highest effort needed
 
 **Books**:
