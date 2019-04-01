@@ -39,24 +39,24 @@
 * US 09.02.01. As a borrower, I want to view the geo location of where to receive a book I will be borrowing. (IN PROGRESS) (Story Points: 4)
 * US 09.01.01. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. (Story Points: 4)
 
-**WOW feature: messaging. (Story Points: ) **
-* US 10.01.01 As a borrower, I want to be put on a wait-list for a book that I have requested that has been accepted by another borrower, so that I can avoid the effort of having to find that book and requesting it again after it becomes available. (Story Points: )
-* US 10.02.01 As an owner, I want to be notified when a book with a wait-list has just switched its status from "borrowed" to "available", so there is the convenience of being able to accept a particular request from a list of requests from multiple borrowers. (Story Points: )
-
 **WOW feature: wait list.** 
-* US 11.01.01 As an owner or borrower, I want to be able to send messages to another user, so that I can be able to ask any questions or let the other user know about any extra information. (Story Points: )
-* US 11.02.01 As an owner or borrower, I want to be able to be notified when a message has been received, so there is the convenience of not always having to check messenger and being able to answer back as soon as possible. (Story Points: )
-* US 11.03.01 As an owner or borrower, I want each message to have a date and time, so there is the convenience of seeing how long its been since a message been sent or received. (Story Points: )
+* US 10.01.01 As a borrower, I want to be put on a wait-list for a book that I have requested that has been accepted by another borrower, so that I can avoid the effort of having to find that book and requesting it again after it becomes available. (Story Points: 3)
+* US 10.02.01 As an owner, I want to be notified when a book with a wait-list has just switched its status from "borrowed" to "available", so there is the convenience of being able to accept a particular request from a list of requests from multiple borrowers. (Story Points: 3)
+
+**WOW feature: Messaging. (Story Points: )**
+* US 11.01.01 As an owner or borrower, I want to be able to send messages to another user, so that I can be able to ask any questions or let the other user know about any extra information. (Story Points: 3)
+* US 11.02.01 As an owner or borrower, I want to be able to be notified when a message has been received, so there is the convenience of not always having to check messenger and being able to answer back as soon as possible. (Story Points: 2)
+* US 11.03.01 As an owner or borrower, I want each message to have a date and time, so there is the convenience of seeing how long its been since a message been sent or received. (Story Points: 1)
 
 ### Sprint #2 (Due March 24)
-* US 01.02.01. As an owner, I want the book description by scanning it off the book (at least the ISBN). (Story Points: )
-* US 06.01.01. As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. (Story Points: )
-* US 06.02.01. As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. (Story Points: )
-* US 07.01.01. As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available. (Story Points: )
-* US 07.02.01. As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available. (Story Points: )
+* US 01.02.01. As an owner, I want the book description by scanning it off the book (at least the ISBN). (Story Points: 4)
+* US 06.01.01. As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. (Story Points: 3)
+* US 06.02.01. As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. (Story Points: 3)
+* US 07.01.01. As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available. (Story Points: 3)
+* US 07.02.01. As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available. (Story Points: 3)
 
 ### Sprint #3 (Due March 31)
-* US 08.01.01. As an owner, I want to optionally attach a photograph to a book of mine. (Story Points: )
-* US 08.02.01. As an owner, I want to delete any attached photograph for a book of mine. (Story Points: )
-* US 08.03.01. As an owner or borrower, I want to view any attached photograph for a book. (Story Points: )
-* US 02.03.01. As an owner or borrower, I want to retrieve and show the profile of a presented username. (Story Points: )
+* US 08.01.01. As an owner, I want to optionally attach a photograph to a book of mine. (Story Points: 3)
+* US 08.02.01. As an owner, I want to delete any attached photograph for a book of mine. (Story Points: 1)
+* US 08.03.01. As an owner or borrower, I want to view any attached photograph for a book. (Story Points: 2)
+* US 02.03.01. As an owner or borrower, I want to retrieve and show the profile of a presented username. (Story Points: 2)
