@@ -1,6 +1,6 @@
-## Part 4 Project Release.
-
 **Story Point Scale: From (1 - 4), 1 = Lowest effort needed, 4 = Highest effort needed**
+
+## Part 4 Project Release.
 
 ### Sprint #1 (Due March 3)
 
