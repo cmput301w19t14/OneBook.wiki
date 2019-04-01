@@ -16,6 +16,8 @@
 
 * **ISBN:** [A unique, internationally utilized number code assigned to books for the purposes of identification and inventory control.](https://www.dictionary.com/browse/international-standard-book-number) Our app uses ISBN to uniquely identify books for users to browse.
 
+* **Scan:** In our app, a user can use their device's camera to scan a book's ISBN to retrieve information (ISBN) or change the status of a book.
+
 ### Application Pages & Project Planning
 
 * **Login Page:** page that validates user credentials 
