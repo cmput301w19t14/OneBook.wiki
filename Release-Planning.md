@@ -34,10 +34,9 @@
 
 ### Sprint #1 (Due March 17)
 
-* US 01.05.01. As an owner, I want to view a list of all my books, filtered by status. (Story Points: 2)
-* US 04.04.01. As an owner, I want to view all the requests on one of my books.(Story Points: 2)
-* US 09.02.01. As a borrower, I want to view the geo location of where to receive a book I will be borrowing. (IN PROGRESS) (Story Points: 4)
-* US 09.01.01. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. (Story Points: 4)
+**Location:**
+* US 09.02.01. As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I know where to go to physically receive my accepted book from the owner. (IN PROGRESS) (Story Points: 4)
+* US 09.01.01. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that I can let borrowers know where to go to physically obtain their accepted book. (Story Points: 4)
 
 **WOW feature: wait list.** 
 * US 10.01.01 As a borrower, I want to be put on a wait-list for a book that I have requested that has been accepted by another borrower, so that I can avoid the effort of having to find that book and requesting it again after it becomes available. (Story Points: 3)
@@ -49,14 +48,16 @@
 * US 11.03.01 As an owner or borrower, I want each message to have a date and time, so there is the convenience of seeing how long its been since a message been sent or received. (Story Points: 1)
 
 ### Sprint #2 (Due March 24)
-* US 01.02.01. As an owner, I want the book description by scanning it off the book (at least the ISBN). (Story Points: 4)
-* US 06.01.01. As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. (Story Points: 3)
-* US 06.02.01. As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. (Story Points: 3)
-* US 07.01.01. As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available. (Story Points: 3)
-* US 07.02.01. As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available. (Story Points: 3)
+* US 01.02.01. As an owner, I want the book description by scanning it off the book (at least the ISBN), so that I avoid the effort of having to enter information about a book by hand. (Story Points: 4)
+* US 06.01.01. As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed, so that I can avoid manually entering the book in the database and manually switching the status. (Story Points: 3)
+* US 06.02.01. As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it, so that I can avoid the inconvenience of manually entering the book's id to confirm my borrowing. (Story Points: 3)
+* US 07.01.01. As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available, so to avoid the inconvenience of manually finding the book by it's identification and switching it's status. (Story Points: 3)
+* US 07.02.01. As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available, so that I can avoid the inconvenience of manually finding the book in the database and switching it's status. (Story Points: 3)
 
 ### Sprint #3 (Due March 31)
-* US 08.01.01. As an owner, I want to optionally attach a photograph to a book of mine. (Story Points: 3)
-* US 08.02.01. As an owner, I want to delete any attached photograph for a book of mine. (Story Points: 1)
-* US 08.03.01. As an owner or borrower, I want to view any attached photograph for a book. (Story Points: 2)
-* US 02.03.01. As an owner or borrower, I want to retrieve and show the profile of a presented username. (Story Points: 2)
+* US 01.05.01. As an owner, I want to view a list of all my books, filtered by status, so to avoid the inconvenience of having to go through the whole list of books to check a certain book's status. (Story Points: 2)
+* US 04.04.01. As an owner, I want to view all the requests on one of my books, so I can see the order of user requests and be able to give the book to the next person once returned and also check user profiles to determine if you want to decline the request.(Story Points: 2)
+* US 08.01.01. As an owner, I want to optionally attach a photograph to a book of mine, so that I can provide more visual information about that particular book, i.e., the cover of the book. (Story Points: 3)
+* US 08.02.01. As an owner, I want to delete any attached photograph for a book of mine, so that I can remove visual information about a particular book that might not be relevant anymore. (Story Points: 1)
+* US 08.03.01. As an owner or borrower, I want to view any attached photograph for a book. so I can be given more details about a book that I would like to borrow. (Story Points: 2)
+* US 02.03.01. As an owner or borrower, I want to retrieve and show the profile of a presented username, i) so as an owner, I can pull up contact information of any particular borrower so I can contact them. ii) so as a borrower, I can possibly contact other borrowers. iii) so in general, I would want to see how many books were burrowed and successfully returned by the user to see how trustworthy they may be. (Story Points: 2)
