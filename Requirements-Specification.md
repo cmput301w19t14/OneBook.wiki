@@ -34,7 +34,7 @@ ii) so as a borrower, I would know which books are available and not have to che
 
 	Story Points: 1
 
--	US 01.04.01
+4. 	US 01.04.01
 As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers,
 so that I avoid the inconvenience of manually selecting each book for this information (description, statuses, borrowers).
 
@@ -42,7 +42,7 @@ so that I avoid the inconvenience of manually selecting each book for this infor
 
 	Story Points: 2
 
--	US 01.05.01
+5. 	US 01.05.01
 As an owner, I want to view a list of all my books, filtered by status,
 so to avoid the inconvenience of having to go through the whole list of books to check a certain book's status 
 
@@ -50,7 +50,7 @@ so to avoid the inconvenience of having to go through the whole list of books to
 
 	Story Points: 2
 
--	US 01.06.01
+6. 	US 01.06.01
 As an owner, I want to view and edit a book description in my books,
 so that I can see in detail what any one book is about, and to be able to increase the accuracy of any particular book's description (i.e., add or modify synopsis).
 
@@ -58,7 +58,7 @@ so that I can see in detail what any one book is about, and to be able to increa
 
 	Story Points: 2
 
--	US 01.07.01
+7. 	US 01.07.01
 As an owner, I want to delete a book in my books,
 so that I don't have books in the system that shouldn't be, i.e., book has been physically removed from the library permanently.
 	
@@ -68,7 +68,7 @@ so that I don't have books in the system that shouldn't be, i.e., book has been 
 
 **User profile:**
 
--	US 02.01.01
+8. 	US 02.01.01
 As an owner or borrower, I want a profile with a unique username and my contact information,
 i) so that I as an owner can have access an account with owner privileges, and be able to communicate with current borrowers.
 ii) so as a borrower, I would want to know which books I have borrowed and know if any books I requested are available as well as the contact information available to the owner.
@@ -77,7 +77,7 @@ ii) so as a borrower, I would want to know which books I have borrowed and know 
 
 	Story Points: 3
 
--	US 02.02.01
+9. 	US 02.02.01
 As an owner or borrower, I want to edit the contact information in my profile,
 so that I can modify the information in case it changes, i.e., new phone number or email address.
 
@@ -85,7 +85,7 @@ so that I can modify the information in case it changes, i.e., new phone number 
 
 	Story Points: 1
 
--	US 02.03.01
+10.	US 02.03.01
 As an owner or borrower, I want to retrieve and show the profile of a presented username,
 i) so as an owner, I can pull up contact information of any particular borrower so I can contact them.
 ii) so as a borrower, I can possibly contact other borrowers.
@@ -97,7 +97,7 @@ iii) so in general, I would want to see how many books were burrowed and success
 
 **Searching:**
 
--	US 03.01.01
+11. 	US 03.01.01
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords,
 so that avoid the effort of going through and selecting each book of all available books to determine if I want to borrow that book or if it's available to be borrowed.
 
@@ -105,7 +105,7 @@ so that avoid the effort of going through and selecting each book of all availab
 
 	Story Points: 3
 
--	US 03.02.01
+12. 	US 03.02.01
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status,
 so that I can find out information on available books about what it's about and who owns it.
 
@@ -115,7 +115,7 @@ so that I can find out information on available books about what it's about and 
 
 **Requesting:**
 
--	US 04.01.01
+13. 	US 04.01.01
 As a borrower, I want to request a book that is not currently accepted or borrowed,
 so that I can eventually borrow the book should it be accepted by the owner.
 
@@ -123,7 +123,7 @@ so that I can eventually borrow the book should it be accepted by the owner.
 
 	Story Points: 2
 
--	US 04.02.01
+14. 	US 04.02.01
 As a borrower, I want to view a list of books I have requested, each book with its description, and owner username,
 so to avoid the effort of manually going through each book in the library to see which ones I have already requested.
 
@@ -131,7 +131,7 @@ so to avoid the effort of manually going through each book in the library to see
 
 	Story Points: 2
 
--	US 04.03.01
+15.	US 04.03.01
 As an owner, I want to be notified of a request,
 so that I can view the request to determine if the request is to be accepted or rejected.
 
