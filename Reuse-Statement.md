@@ -7,9 +7,9 @@
 
 * https://firebase.google.com/docs/database/android/read-and-write
 
-* https://www.homeandlearn.co.uk/android/intent_put_extra.html
+* ["Use Intents to send data to another Activity"](https://www.homeandlearn.co.uk/android/intent_put_extra.html)
 
-* [How to get retrieve data from firebase database 2018](https://www.youtube.com/watch?v=xNWcnfQggCk) was used to learn about Firebase
+* ["How to get retrieve data from firebase database 2018"](https://www.youtube.com/watch?v=xNWcnfQggCk) was used to learn how to send data to another activity.
 
 * [CodingWithMitch YouTube Channel](https://www.youtube.com/channel/UCoNZZLhPuuRteu02rh7bzsw) was used for general reference on various topics
 
