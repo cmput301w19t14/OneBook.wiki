@@ -27,7 +27,3 @@ Our video:
 ## License
 
 OneBook is licensed under the Apache License 2.0 license ([LICENSE](https://github.com/firebase/firebase-android-sdk/blob/master/LICENSE))
-
-## Our Logo:
-
-![](https://cdn.discordapp.com/attachments/541078751287443456/562115893329657896/One_Book_Logo_small6074.png)
