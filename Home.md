@@ -10,6 +10,4 @@
 
 ## License
 
-OneBook is licensed under the Apache License 2.0 license
-
-[LICENSE](https://github.com/firebase/firebase-android-sdk/blob/master/LICENSE)
+OneBook is licensed under the Apache License 2.0 license ([LICENSE](https://github.com/firebase/firebase-android-sdk/blob/master/LICENSE))
