@@ -5,18 +5,18 @@
 ### Sprint #1 (Due March 3)
 
 **Create and edit account:**
-* US 02.01.01. As an owner or borrower, I want a profile with a unique username and my contact information. (Story Points: 3)
-* US 02.02.01. As an owner or borrower, I want to edit the contact information in my profile. (Story Points: 1)
+* US 02.01.01. As an owner or borrower, I want a profile with a unique username and my contact information, i) so that I as an owner can have access an account with owner privileges, and be able to communicate with current borrowers. ii) so as a borrower, I would want to know which books I have borrowed and know if any books I requested are available as well as the contact information available to the owner. (Story Points: 3)
+* US 02.02.01. As an owner or borrower, I want to edit the contact information in my profile, so that I can modify the information in case it changes, i.e., new phone number or email address. (Story Points: 1)
 
 **Create and view books:**
-* US 01.01.01. As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). (Story Points: 2)
-* US 01.06.01. As an owner, I want to view and edit a book description in my books. (Story Points: 2)
-* US 01.07.01. As an owner, I want to delete a book in my books. (Story Points: 1)
-* US 01.04.01. As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers. (Story Points: 2)
+* US 01.01.01. As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN), so that borrowers can see the book in the list of available books, and be able to see the description of the book to determine if that is the book they want to borrow. (Story Points: 2)
+* US 01.06.01. As an owner, I want to view and edit a book description in my books, so that I can see in detail what any one book is about, and to be able to increase the accuracy of any particular book's description (i.e., add or modify synopsis). (Story Points: 2)
+* US 01.07.01. As an owner, I want to delete a book in my books, so that I don't have books in the system that shouldn't be, i.e., book has been physically removed from the library permanently. (Story Points: 1)
+* US 01.04.01. As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers, so that I avoid the inconvenience of manually selecting each book for this information (description, statuses, borrowers). (Story Points: 2)
 
 **Search books:**
-* US 03.01.01. As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. (Story Points: 3)
-* US 03.02.01. As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status. (Story Points: 1)
+* US 03.01.01. As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords, so that avoid the effort of going through and selecting each book of all available books to determine if I want to borrow that book or if it's available to be borrowed. (Story Points: 3)
+* US 03.02.01. As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status, so that I can find out information on available books about what it's about and who owns it. (Story Points: 1)
 
 ### Sprint #2 (Due March 10)
 
