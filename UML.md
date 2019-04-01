@@ -19,7 +19,7 @@ _Aggregations:_ Request object
 \
 **Message:**\
 Message objects has the message from the user and when it was sent
-* holds the inputed message
+* holds the inputted message
 
 _Compositions:_ MessagingSystem object
 
