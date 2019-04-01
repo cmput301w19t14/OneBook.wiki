@@ -27,3 +27,5 @@
 * https://www.youtube.com/watch?v=fJWFeW09qeE
 
 * https://stackoverflow.com/questions/5448653/how-to-implement-onbackpressed-in-fragments
+
+* https://stackoverflow.com/questions/38438619/how-to-return-to-previous-fragment-by-clicking-backnot-hardware-back-button
