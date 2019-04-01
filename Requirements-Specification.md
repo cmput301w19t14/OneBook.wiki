@@ -66,6 +66,7 @@ i) so that I as an owner can have access an account with owner privileges, and b
     * Story Points: 3
 
 12. US 03.02.01. As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status, so that I can find out information on available books about what it's about and who owns it.
+    * Go through all books in the Firebase and check for keywords
     * Priority: Essential
     * Story Points: 1
 
@@ -77,32 +78,35 @@ so that I can eventually borrow the book should it be accepted by the owner.
     * Story Points: 2
 
 14. US 04.02.01. As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, so to avoid the effort of manually going through each book in the library to see which ones I have already requested.
+    * Create RecyclerView with all books
     * Priority: Non-essential
     * Story Points: 2
 
 15. US 04.03.01. As an owner, I want to be notified of a request, so that I can view the request to determine if the request is to be accepted or rejected.
+    * Add notification to the Notification screen (Home Screen)
     * Priority: Non-essential
     * Story Points: 3
 
 16.	US 04.04.01. As an owner, I want to view all the requests on one of my books,
 so I can see the order of user requests and be able to give the book to the next person once returned and also check user profiles to determine if you want to decline the request.
+    * Add RecyclerView to the bottom of View Book page
     * Priority: Essential
     * Story Points: 2
 
 **Accepting:**
 
 17.	US 05.01.01. As an owner, I want to accept a request on one of my books. (Any other requests are declined,
-so that I can lend out the book to the accepted borrower and change the status of the book.
+so that I can lend out the book to the accepted borrower and change the status of the book).
+    * Create Alert Dialog where user is prompted to accept request
     * Priority: Essential
     * Story Points: 1
 
-18.	US 05.02.01. As an owner, I want to decline a request on one of my books,
-so that I can make sure that certain books are not being lended out to borrowers that I don't think should be borrowing a particular book.
+18.	US 05.02.01. As an owner, I want to decline a request on one of my books, so that I can make sure that certain books are not being lended out to borrowers that I don't think should be borrowing a particular book.
+    * Create Alert Dialog where user is prompted to reject request
     * Priority: Essential
     * Story Points: 1
 
-19.	US 05.03.01. As a borrower, I want to be notified of an accepted request,
-so that I can know if a book that I requested will actually be lended to me.
+19.	US 05.03.01. As a borrower, I want to be notified of an accepted request, so that I can know if a book that I requested will actually be lended to me.
     * Priority: Non-essential
     * Story Points: 2
 
