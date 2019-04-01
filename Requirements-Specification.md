@@ -8,7 +8,7 @@ Story Point Scale: From (1 - 4), 1 = Lowest effort needed, 4 = Highest effort ne
 
 2. US 01.02.01. As an owner, I want the book description by scanning it off the book (at least the ISBN),
 so that I avoid the effort of having to enter information about a book by hand
-    * Use Google API to scan barcode
+    * Use Google API to scan bar-code
     * Priority: Non-essential
     * Story Points: 4
 
