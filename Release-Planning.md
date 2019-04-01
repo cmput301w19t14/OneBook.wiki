@@ -12,7 +12,7 @@ _Need to finish: update story point scale and prioritize riskier requirements ea
 
 **Create and view books:**
 * **US 01.01.01.** As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN), so that borrowers can see the book in the list of available books, and be able to see the description of the book to determine if that is the book they want to borrow. (Story Points: 2)
-* _**US 01.06.01.** As an owner, I want to view and edit a book description in my books,_ so that I can see in detail what any one book is about, and to be able to increase the accuracy of any particular book's description (i.e., add or modify synopsis). (Story Points: 2)
+* **US 01.06.01.** As an owner, I want to view and edit a book description in my books, so that I can see in detail what any one book is about, and to be able to increase the accuracy of any particular book's description (i.e., add or modify synopsis). (Story Points: 2)
 * **US 01.07.01.** As an owner, I want to delete a book in my books, so that I don't have books in the system that shouldn't be, i.e., book has been physically removed from the library permanently. (Story Points: 1)
 * **US 01.04.01.** As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers, so that I avoid the inconvenience of manually selecting each book for this information (description, statuses, borrowers). (Story Points: 2)
 
