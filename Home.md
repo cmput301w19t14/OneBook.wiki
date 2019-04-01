@@ -1,3 +1,5 @@
+![](https://cdn.discordapp.com/attachments/541078751287443456/562125997441417227/One_Book_Logo.png =250x250)
+
 Welcome to the OneBook wiki!
 
 OneBook is an app for tracking and managing borrowed books between users.
