@@ -14,19 +14,21 @@ Story Point Scale: From (1 - 4), 1 = Lowest effort needed, 4 = Highest effort ne
 
 2. US 01.02.01. As an owner, I want the book description by scanning it off the book (at least the ISBN),
 so that I avoid the effort of having to enter information about a book by hand
+    * Use Google API to scan barcode
     * Priority: Non-essential
     * Story Points: 4
 
-3. US 01.03.01. As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed, i) so as an owner, I can see which books are still available in the library or due to be borrowed (if requested and later accepted).
-ii) so as a borrower, I would know which books are available and not have to check manually.
+3. US 01.03.01. As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed, i) so as an owner, I can see which books are still available in the library or due to be borrowed (if requested and later accepted). ii) so as a borrower, I would know which books are available and not have to check manually.
     * Priority: Essential
     * Story Points: 1
 
 4. US 01.04.01. As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers, so that I avoid the inconvenience of manually selecting each book for this information (description, statuses, borrowers).
+    * Create Recycler View with all books user owns
     * Priority: Essential
     * Story Points: 2
 
 5. US 01.05.01. As an owner, I want to view a list of all my books, filtered by status, so to avoid the inconvenience of having to go through the whole list of books to check a certain book's status 
+    * Add a filtering button to the menu and open Alert Dialog in which user can choose filtering options
     * Priority: Non-essential
     * Story Points: 2
 
@@ -35,6 +37,7 @@ ii) so as a borrower, I would know which books are available and not have to che
     * Story Points: 2
 
 7. US 01.07.01. As an owner, I want to delete a book in my books, so that I don't have books in the system that shouldn't be, i.e., book has been physically removed from the library permanently.
+    * Delete books from Firebase
     * Priority: Essential
     * Story Points: 1
 
