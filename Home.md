@@ -1,4 +1,4 @@
-# Welcome to the OneBook wiki!
+**Welcome to the OneBook wiki!**
 
 ## Team Members (Team 14):
 * Anastasia Borissova - aborisso
