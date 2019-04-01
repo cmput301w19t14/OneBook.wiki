@@ -8,28 +8,8 @@
 * Dimitri Trofimuk - dbtrofim
 * Natalie Hervieux - nhervieu
 
-## Dependencies
+## License
 
-### Firebase SDK
-
-The Firebase SDK is licensed under the Apache License 2.0 license
-
-No changes were made
-
-[LICENSE](https://github.com/firebase/firebase-android-sdk/blob/master/LICENSE)
-
-### GSON
-
-The GSON is licensed under the Apache License 2.0 license
-
-No changes were made
-
-[LICENSE](https://github.com/firebase/firebase-android-sdk/blob/master/LICENSE)
-
-### RecyclerView
-
-The RecyclerView is licensed under the Apache License 2.0 license
-
-No changes were made
+OneBook is licensed under the Apache License 2.0 license
 
 [LICENSE](https://github.com/firebase/firebase-android-sdk/blob/master/LICENSE)
