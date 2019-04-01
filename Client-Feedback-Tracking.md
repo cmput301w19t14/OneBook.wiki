@@ -32,7 +32,7 @@
 
 **Reuse Statement:** Reuse statement are updated to include what parts of code were copied and where
 
-**Tool Practices:** All team members commit to Git/Wiki regularly
+**Tool Practices:** All team members commit to Git/Wiki regularly. We also practiced pair programming a lot, so for some cases the amount of commits is not proportional.
 
 
 # Part 3 
