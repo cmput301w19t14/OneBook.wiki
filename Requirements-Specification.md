@@ -72,13 +72,11 @@ so that I can eventually borrow the book should it be accepted by the owner.
     * Priority: Essential
     * Story Points: 2
 
-14. 	US 04.02.01. As a borrower, I want to view a list of books I have requested, each book with its description, and owner username,
-so to avoid the effort of manually going through each book in the library to see which ones I have already requested.
+14. US 04.02.01. As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, so to avoid the effort of manually going through each book in the library to see which ones I have already requested.
     * Priority: Non-essential
     * Story Points: 2
 
-15.	US 04.03.01. As an owner, I want to be notified of a request,
-so that I can view the request to determine if the request is to be accepted or rejected.
+15.US 04.03.01. As an owner, I want to be notified of a request, so that I can view the request to determine if the request is to be accepted or rejected.
     * Priority: Non-essential
     * Story Points: 3
 
