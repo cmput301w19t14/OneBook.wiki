@@ -10,7 +10,7 @@
 * **Requester:** sub-type of user who requests to borrow a book from an owner, but may not get to borrow it
 
 ### Product Details
-* **Book:** a physical copy of a written document that has an ISBN. Note that serial publications like magazines and journals do not cont. <https://www.isbn-international.org/content/what-isbn>
+* **Book:** [a physical copy of a written document that has an ISBN. Note that serial publications like magazines and journals do not cont.  ](https://www.isbn-international.org/content/what-isbn)
 
 ### Application Pages & Project Planning
 
