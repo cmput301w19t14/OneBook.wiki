@@ -49,3 +49,6 @@
 
 * [grabbing photos from the database] https://stackoverflow.com/questions/50570893/after-upload-a-file-in-android-firebase-storage-how-get-the-file-download-url-g/50572357
     * influenced EditBookActivity,UserProfile,BookAdapter,MessageAdapter 
+
+* [icons] https://www.iconfinder.com/iconsets/circle-icons-1
+    * icons used on notifications page
